@@ -1,0 +1,2 @@
+00:00:02.829986 Using execution engine 1
+00:00:02.852212 HM: HMR3Init: Attempting fall back to NEM: AMD-V is not available

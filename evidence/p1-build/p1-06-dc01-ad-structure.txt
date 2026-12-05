@@ -1,0 +1,8 @@
+﻿Users: 25
+OUs under ECORP: 12
+
+SamAccountName  
+--------------  
+GG-Finance-Staff
+
+

@@ -1,0 +1,25 @@
+*** Request to UnKnown timed-out
+DNS request timed out.
+    timeout was 2 seconds.
+Server:  UnKnown
+Address:  10.10.10.10
+
+DNS request timed out.
+    timeout was 2 seconds.
+DNS request timed out.
+    timeout was 2 seconds.
+
+Pinging DC01.evilcorp.internal [10.10.10.10] with 32 bytes of data:
+Reply from 10.10.10.101: Destination host unreachable.
+Request timed out.
+
+Ping statistics for 10.10.10.10:
+    Packets: Sent = 2, Received = 1, Lost = 1 (50% loss),
+System error 53 has occurred.
+
+The network path was not found.
+
+System error 53 has occurred.
+
+The network path was not found.
+

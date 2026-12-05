@@ -1,0 +1,5 @@
+﻿
+Allow ECORP\helpdesk                  Reset Password
+Allow ECORP\helpdesk                  SPECIAL ACCESS for pwdLastSet
+
+

@@ -1,0 +1,67 @@
+﻿Captured: 2026-11-27T15:49:16
+--- whoami
+ws01\ws01
+--- nltest /dsgetdc:evilcorp.internal
+           DC: \\DC01.evilcorp.internal
+      Address: \\10.10.10.10
+     Dom Guid: aa9634dd-32bd-438c-83da-d803210b6b9e
+     Dom Name: evilcorp.internal
+  Forest Name: evilcorp.internal
+ Dc Site Name: Default-First-Site-Name
+Our Site Name: Default-First-Site-Name
+        Flags: PDC GC DS LDAP KDC TIMESERV GTIMESERV WRITABLE DNS_DC DNS_DOMAIN DNS_FOREST CLOSE_SITE FULL_SECRET WS DS_8 DS_9 DS_10 KEYLIST
+The command completed successfully
+--- w32tm /query /source
+The following error occurred: The service has not been started. (0x80070426)
+--- Test-ComputerSecureChannel
+--- gpresult /r /scope:computer (needs elevation)
+
+Microsoft (R) Windows (R) Operating System Group Policy Result tool v2.0
+c Microsoft Corporation. All rights reserved.
+
+Created on ?2026-?11-?27 at 3:49:20 PM
+
+
+
+RSOP data for  on WS01 : Logging Mode
+--------------------------------------
+
+OS Configuration:            Standalone Workstation
+OS Version:                  10.0.26300
+Site Name:                   N/A
+Roaming Profile:             
+Local Profile:               
+Connected over a slow link?: No
+
+
+COMPUTER SETTINGS
+------------------
+    
+    Last time Group Policy was applied: 2026-11-27 at 3:21:48 PM
+    Group Policy was applied from:      N/A
+    Group Policy slow link threshold:   500 kbps
+    Domain Name:                        [REDACTED-NAME]
+    Domain Type:                        WindowsNT 4
+
+    Applied Group Policy Objects
+    -----------------------------
+        N/A
+
+    The following GPOs were not applied because they were filtered out
+    -------------------------------------------------------------------
+        Local Group Policy
+            Filtering:  Not Applied (Empty)
+
+    The computer is a part of the following security groups
+    -------------------------------------------------------
+        System Mandatory Level
+        Everyone
+        BUILTIN\Users
+        NT AUTHORITY\SERVICE
+        CONSOLE LOGON
+        NT AUTHORITY\Authenticated Users
+        This Organization
+        gpsvc
+        LOCAL
+        BUILTIN\Administrators
+        

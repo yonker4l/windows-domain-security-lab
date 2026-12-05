@@ -1,0 +1,22 @@
+PS C:\Users\Administrator> cscript //nologo C:\Windows\System32\slmgr.vbs /ato
+Activating Windows(R), ServerStandardEval edition (c1a197b6-ba5e-4394-b9bf-b659a6c1b873) ...
+Product activated successfully.
+
+PS C:\Users\Administrator> cscript //nologo C:\Windows\System32\slmgr.vbs /dlv
+Software licensing service version: 10.0.20348.587
+
+Name: Windows(R), ServerStandardEval edition
+Description: Windows(R) Operating System, TIMEBASED_EVAL channel
+Activation ID: [REDACTED]
+Application ID: 55c92734-d682-4d71-983e-d6ec3f16059f
+Extended PID: [REDACTED]
+Product Key Channel: Retail:TB:Eval
+Installation ID: [REDACTED]
+Use License URL: https://activation-v2.sls.microsoft.com/SLActivateProduct/SLActivateProduct.asmx?configextension=Retail
+Validation URL: https://validation-v2.sls.microsoft.com/SLWGA/slwga.asmx
+Partial Product Key: [REDACTED]
+License Status: Licensed
+Timebased activation expiration: 259191 minute(s) (180 day(s))
+Remaining Windows rearm count: 6
+Remaining SKU rearm count: 6
+Trusted time: 11/20/2026 6:50:21 PM

@@ -1,0 +1,19 @@
+﻿System audit policy
+
+Category/Subcategory                      Setting
+Logon/Logoff
+  Logon                                   Success and Failure
+
+Object Access
+  File Share                              Success and Failure
+
+Account Management
+  User Account Management                 Success and Failure
+
+Account Logon
+  Kerberos Authentication Service         Success and Failure
+
+
+        GPO-Audit-Baseline
+
+

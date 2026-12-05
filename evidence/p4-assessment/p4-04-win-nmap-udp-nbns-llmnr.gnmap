@@ -1,0 +1,6 @@
+# Nmap 7.991 scan initiated Mon Nov 30 08:23:07 2026 as: /usr/lib/nmap/nmap -sU -p 137,5355 -oA /-04-win-nmap-udp-nbns-llmnr 10.10.10.10,101
+Host: 10.10.10.10 (DC01.evilcorp.internal)	Status: Up
+Host: 10.10.10.10 (DC01.evilcorp.internal)	Ports: 137/open/udp//netbios-ns///, 5355/open|filtered/udp//llmnr///
+Host: 10.10.10.101 (WS01.evilcorp.internal)	Status: Up
+Host: 10.10.10.101 (WS01.evilcorp.internal)	Ports: 137/open|filtered/udp//netbios-ns///, 5355/open|filtered/udp//llmnr///
+# Nmap done at Mon Nov 30 08:23:09 2026 -- 2 IP addresses (2 hosts up) scanned in 1.38 seconds

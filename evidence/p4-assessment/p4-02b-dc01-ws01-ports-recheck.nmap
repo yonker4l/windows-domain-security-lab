@@ -1,0 +1,22 @@
+# Nmap 7.991 scan initiated Tue Dec  1 13:38:25 2026 as: /usr/lib/nmap/nmap -sS -p 135,139,445,389 -oA /media/sf_evidence/p4/p4-02b-dc01-ws01-ports-recheck 10.10.10.10,101
+Nmap scan report for DC01.evilcorp.internal (10.10.10.10)
+Host is up (0.0067s latency).
+
+PORT    STATE SERVICE
+135/tcp open  msrpc
+139/tcp open  netbios-ssn
+389/tcp open  ldap
+445/tcp open  microsoft-ds
+MAC Address: 08:00:27:04:C2:97 (Oracle VirtualBox virtual NIC)
+
+Nmap scan report for WS01.evilcorp.internal (10.10.10.101)
+Host is up (0.0058s latency).
+
+PORT    STATE    SERVICE
+135/tcp open     msrpc
+139/tcp open     netbios-ssn
+389/tcp filtered ldap
+445/tcp open     microsoft-ds
+MAC Address: 08:00:27:6C:9F:74 (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Tue Dec  1 13:38:27 2026 -- 2 IP addresses (2 hosts up) scanned in 1.50 seconds

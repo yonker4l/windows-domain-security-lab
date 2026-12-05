@@ -1,0 +1,3 @@
+.gitignore:3:*credentials*	lab-credentials.md
+.gitignore:11:*.iso	test.iso
+.gitignore:26:configs/sysmon/*.xml	configs/sysmon/x.xml

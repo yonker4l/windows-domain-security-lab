@@ -1,0 +1,10 @@
+﻿         An error event occurred.  EventID: 0xC0001B83
+
+            Time Generated: 11/24/2026   21:20:19
+
+            Event String:
+
+            The Delivery Optimization service did not shut down properly after receiving a preshutdown control.
+
+         ......................... DC01 failed test SystemLog
+

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Tue Dec  1 13:38:25 2026 as: /usr/lib/nmap/nmap -sS -p 135,139,445,389 -oA /media/sf_evidence/p4/p4-02b-dc01-ws01-ports-recheck 10.10.10.10,101 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sS -p 135,139,445,389 -oA /media/sf_evidence/p4/p4-02b-dc01-ws01-ports-recheck 10.10.10.10,101" start="1796157505" startstr="Tue Dec  1 13:38:25 2026" version="7.991" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="4" services="135,139,389,445"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.10.10.101" addrtype="ipv4"/>
+<address addr="08:00:27:6C:9F:74" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.10.10.10" addrtype="ipv4"/>
+<address addr="08:00:27:04:C2:97" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1796157505" endtime="1796157505"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.10.10.10" addrtype="ipv4"/>
+<address addr="08:00:27:04:C2:97" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames>
+<hostname name="DC01.evilcorp.internal" type="PTR"/>
+</hostnames>
+<ports><port protocol="tcp" portid="135"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="msrpc" method="table" conf="3"/></port>
+<port protocol="tcp" portid="139"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="netbios-ssn" method="table" conf="3"/></port>
+<port protocol="tcp" portid="389"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="ldap" method="table" conf="3"/></port>
+<port protocol="tcp" portid="445"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="microsoft-ds" method="table" conf="3"/></port>
+</ports>
+<times srtt="6741" rttvar="3841" to="100000"/>
+</host>
+<host starttime="1796157505" endtime="1796157507"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.10.10.101" addrtype="ipv4"/>
+<address addr="08:00:27:6C:9F:74" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames>
+<hostname name="WS01.evilcorp.internal" type="PTR"/>
+</hostnames>
+<ports><port protocol="tcp" portid="135"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="msrpc" method="table" conf="3"/></port>
+<port protocol="tcp" portid="139"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="netbios-ssn" method="table" conf="3"/></port>
+<port protocol="tcp" portid="389"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="ldap" method="table" conf="3"/></port>
+<port protocol="tcp" portid="445"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="microsoft-ds" method="table" conf="3"/></port>
+</ports>
+<times srtt="5779" rttvar="3496" to="100000"/>
+</host>
+<runstats><finished time="1796157507" timestr="Tue Dec  1 13:38:27 2026" summary="Nmap done at Tue Dec  1 13:38:27 2026; 2 IP addresses (2 hosts up) scanned in 1.50 seconds" elapsed="1.50" exit="success"/><hosts up="2" down="0" total="2"/>
+</runstats>
+</nmaprun>

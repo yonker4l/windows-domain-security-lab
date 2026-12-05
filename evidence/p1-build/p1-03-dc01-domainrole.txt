@@ -1,0 +1,9 @@
+﻿ecorp\administrator
+
+
+Name       : DC01
+Domain     : evilcorp.internal
+DomainRole : 5
+
+
+

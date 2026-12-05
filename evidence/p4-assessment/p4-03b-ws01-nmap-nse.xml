@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Tue Dec  1 13:39:55 2026 as: /usr/lib/nmap/nmap -sS -p 139,389,445,3389 -&#45;script smb-protocols,smb2-security-mode,smb-os-discovery,ldap-rootdse,rdp-ntlm-info -oA /media/sf_evidence/p4/p4-03b-ws01-nmap-nse 10.10.10.101 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sS -p 139,389,445,3389 -&#45;script smb-protocols,smb2-security-mode,smb-os-discovery,ldap-rootdse,rdp-ntlm-info -oA /media/sf_evidence/p4/p4-03b-ws01-nmap-nse 10.10.10.101" start="1796157595" startstr="Tue Dec  1 13:39:55 2026" version="7.991" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="4" services="139,389,445,3389"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.10.10.101" addrtype="ipv4"/>
+<address addr="08:00:27:6C:9F:74" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1796157595" endtime="1796157596"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.10.10.101" addrtype="ipv4"/>
+<address addr="08:00:27:6C:9F:74" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames>
+<hostname name="WS01.evilcorp.internal" type="PTR"/>
+</hostnames>
+<ports><port protocol="tcp" portid="139"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="netbios-ssn" method="table" conf="3"/></port>
+<port protocol="tcp" portid="389"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="ldap" method="table" conf="3"/></port>
+<port protocol="tcp" portid="445"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="microsoft-ds" method="table" conf="3"/></port>
+<port protocol="tcp" portid="3389"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="ms-wbt-server" method="table" conf="3"/></port>
+</ports>
+<hostscript><script id="smb-protocols" output="&#xa;  dialects: &#xa;    2.0.2&#xa;    2.1&#xa;    3.0&#xa;    3.0.2&#xa;    3.1.1"><table key="dialects">
+<elem>2.0.2</elem>
+<elem>2.1</elem>
+<elem>3.0</elem>
+<elem>3.0.2</elem>
+<elem>3.1.1</elem>
+</table>
+</script><script id="smb2-security-mode" output="&#xa;  3.1.1: &#xa;    Message signing enabled but not required"><table key="3.1.1">
+<elem>Message signing enabled but not required</elem>
+</table>
+</script></hostscript><times srtt="3702" rttvar="3326" to="100000"/>
+</host>
+<runstats><finished time="1796157596" timestr="Tue Dec  1 13:39:56 2026" summary="Nmap done at Tue Dec  1 13:39:56 2026; 1 IP address (1 host up) scanned in 1.68 seconds" elapsed="1.68" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

@@ -1,0 +1,9 @@
+Captured: 2026-11-27 18:41 (read from Splunk Web > Settings > Licensing, http://siem01.evilcorp.internal:8000)
+License group: Trial license group (standalone license server)
+Indexer name: siem01
+License expiration: Jan 26, 2027, 5:35:54 PM (WS01 clock, which ran 1 h behind real time)
+Licensed daily volume: 500 MB
+Volume used today: 0 MB (0% of quota)
+Warning count: 0
+Licensing alerts: none; permanent violations: none
+Browser showed "Not secure": Splunk Web served over plain HTTP.

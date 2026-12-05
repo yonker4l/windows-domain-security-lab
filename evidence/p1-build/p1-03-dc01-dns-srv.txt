@@ -1,0 +1,13 @@
+﻿
+Name                                     Type   TTL   Section    NameTarget                     Priority Weight Port
+----                                     ----   ---   -------    ----------                     -------- ------ ----
+_ldap._tcp.dc._msdcs.evilcorp.internal   SRV    600   Answer     dc01.evilcorp.internal         0        100    389 
+
+Name       : dc01.evilcorp.internal
+QueryType  : A
+TTL        : 3600
+Section    : Additional
+IP4Address : 10.10.10.10
+
+
+

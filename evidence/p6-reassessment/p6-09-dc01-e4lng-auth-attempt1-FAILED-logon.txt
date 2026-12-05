@@ -1,0 +1,93 @@
+[92mENUM4LINUX - next generation (v1.3.10)[0m
+
+ ==========================
+|    Target Information    |
+ ==========================
+[94m[*] Target ........... 10.10.10.10[0m
+[94m[*] Username ......... 'mkhan'[0m
+[94m[*] Random Username .. 'sbrrbrfv'[0m
+[94m[*] Password ......... ''[0m
+[94m[*] Timeout .......... 10 second(s)[0m
+
+ ====================================
+|    Listener Scan on 10.10.10.10    |
+ ====================================
+[94m[*] Checking LDAP[0m
+[92m[+] LDAP is accessible on 389/tcp[0m
+[94m[*] Checking LDAPS[0m
+[92m[+] LDAPS is accessible on 636/tcp[0m
+[94m[*] Checking SMB[0m
+[92m[+] SMB is accessible on 445/tcp[0m
+[94m[*] Checking SMB over NetBIOS[0m
+[91m[-] Could not connect to SMB over NetBIOS on 139/tcp: timed out[0m
+
+ ===================================================
+|    Domain Information via LDAP for 10.10.10.10    |
+ ===================================================
+[94m[*] Trying LDAP[0m
+[92m[+] Appears to be root/parent DC[0m
+[92m[+] Long domain name is: evilcorp.internal[0m
+
+ ==========================================================
+|    NetBIOS Names and Workgroup/Domain for 10.10.10.10    |
+ ==========================================================
+[91m[-] Could not get NetBIOS names information via 'nmblookup': timed out[0m
+
+ ========================================
+|    SMB Dialect Check on 10.10.10.10    |
+ ========================================
+[94m[*] Trying on 445/tcp[0m
+[92m[+] Supported dialects and settings:
+Supported dialects:
+  SMB 1.0: false
+  SMB 2.0.2: true
+  SMB 2.1: true
+  SMB 3.0: true
+  SMB 3.1.1: true
+Preferred dialect: SMB 3.1.1
+SMB1 only: false
+SMB signing required: true[0m
+
+ ==========================================================
+|    Domain Information via SMB session for 10.10.10.10    |
+ ==========================================================
+[94m[*] Enumerating via unauthenticated SMB session on 445/tcp[0m
+[92m[+] Found domain information via SMB
+NetBIOS computer name: DC01
+NetBIOS domain name: ECORP
+DNS domain: evilcorp.internal
+FQDN: DC01.evilcorp.internal
+Derived membership: domain member
+Derived domain: ECORP[0m
+
+ ========================================
+|    RPC Session Check on 10.10.10.10    |
+ ========================================
+[94m[*] Check for anonymous access (null session)[0m
+[92m[+] Server allows authentication via username '' and password ''[0m
+[94m[*] Check for password authentication[0m
+[91m[-] Could not establish password session: STATUS_LOGON_FAILURE[0m
+[94m[*] Check for guest access[0m
+[91m[-] Could not establish guest session: STATUS_LOGON_FAILURE[0m
+
+ ==============================================
+|    OS Information via RPC for 10.10.10.10    |
+ ==============================================
+[94m[*] Enumerating via unauthenticated SMB session on 445/tcp[0m
+[92m[+] Found OS information via SMB[0m
+[94m[*] Enumerating via 'srvinfo'[0m
+[91m[-] Skipping 'srvinfo' run, not possible with provided credentials[0m
+[92m[+] After merging OS information we have the following result:
+OS: Windows 10, Windows Server 2019, Windows Server 2016
+OS version: '10.0'
+OS release: ''
+OS build: '20348'
+Native OS: not supported
+Native LAN manager: not supported
+Platform id: null
+Server type: null
+Server type string: null[0m
+
+[93m[!] Aborting remainder of tests, sessions are possible, but not with the provided credentials (see session check results)[0m
+
+Completed after 20.21 seconds

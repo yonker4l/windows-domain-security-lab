@@ -1,0 +1,8 @@
+﻿
+Name           InstallState
+----           ------------
+FS-SMB1           Available
+FS-SMB1-CLIENT    Available
+FS-SMB1-SERVER    Available
+
+

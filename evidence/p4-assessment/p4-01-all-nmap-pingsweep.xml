@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Mon Nov 30 00:40:20 2026 as: /usr/lib/nmap/nmap -sn -oA /-01-all-nmap-pingsweep 10.10.10.0/24 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sn -oA /-01-all-nmap-pingsweep 10.10.10.0/24" start="1796024420" startstr="Mon Nov 30 00:40:20 2026" version="7.991" xmloutputversion="1.05">
+<verbose level="0"/>
+<debugging level="0"/>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.10.10.1" addrtype="ipv4"/>
+<address addr="52:54:00:12:35:00" addrtype="mac" vendor="QEMU virtual NIC"/>
+<hostnames>
+</hostnames>
+<times srtt="4828" rttvar="5000" to="100000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.10.10.20" addrtype="ipv4"/>
+<address addr="08:00:27:E4:AA:B7" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames>
+</hostnames>
+<times srtt="4356" rttvar="4642" to="100000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="10.10.10.101" addrtype="ipv4"/>
+<address addr="08:00:27:6C:9F:74" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames>
+</hostnames>
+<times srtt="5117" rttvar="2750" to="100000"/>
+</host>
+<host><status state="up" reason="localhost-response" reason_ttl="0"/>
+<address addr="10.10.10.50" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</host>
+<runstats><finished time="1796024431" timestr="Mon Nov 30 00:40:31 2026" summary="Nmap done at Mon Nov 30 00:40:31 2026; 256 IP addresses (4 hosts up) scanned in 11.00 seconds" elapsed="11.00" exit="success"/><hosts up="4" down="252" total="256"/>
+</runstats>
+</nmaprun>

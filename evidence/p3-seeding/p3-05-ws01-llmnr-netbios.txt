@@ -1,0 +1,8 @@
+﻿Host: WS01
+EnableMulticast: not set (LLMNR on by default)
+
+Description                          TcpipNetbiosOptions
+-----------                          -------------------
+Intel(R) PRO/1000 MT Desktop Adapter                   0
+
+

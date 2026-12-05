@@ -1,0 +1,605 @@
+{
+    "target": {
+        "host": "10.10.10.10"
+    },
+    "credentials": {
+        "auth_method": "password",
+        "user": "mkhan",
+        "password": "<REDACTED>",
+        "domain": "",
+        "ticket_file": "",
+        "nthash": "",
+        "random_user": "uzqjvvgz"
+    },
+    "listeners": {
+        "LDAP": {
+            "port": 389,
+            "accessible": true
+        },
+        "LDAPS": {
+            "port": 636,
+            "accessible": true
+        },
+        "SMB": {
+            "port": 445,
+            "accessible": true
+        },
+        "SMB over NetBIOS": {
+            "port": 139,
+            "accessible": true
+        }
+    },
+    "is_parent_dc": true,
+    "is_child_dc": false,
+    "long_domain": "evilcorp.internal",
+    "domain": "ECORP",
+    "nmblookup": [
+        "DC01            <00> -         B <ACTIVE>  Workstation Service",
+        "ECORP           <00> - <GROUP> B <ACTIVE>  Domain/Workgroup Name",
+        "ECORP           <1c> - <GROUP> B <ACTIVE>  Domain Controllers",
+        "DC01            <20> -         B <ACTIVE>  File Server Service",
+        "ECORP           <1e> - <GROUP> B <ACTIVE>  Browser Service Elections",
+        "ECORP           <1b> -         B <ACTIVE>  Domain Master Browser",
+        "ECORP           <1d> -         B <ACTIVE>  Master Browser",
+        "..__MSBROWSE__. <01> - <GROUP> B <ACTIVE>  Master Browser",
+        "MAC Address = 08-00-27-04-C2-97"
+    ],
+    "smb_dialects": {
+        "Supported dialects": {
+            "SMB 1.0": true,
+            "SMB 2.0.2": true,
+            "SMB 2.1": true,
+            "SMB 3.0": true,
+            "SMB 3.1.1": true
+        },
+        "Preferred dialect": "SMB 3.1.1",
+        "SMB1 only": false,
+        "SMB signing required": true
+    },
+    "smb_domain_info": {
+        "NetBIOS computer name": "DC01",
+        "NetBIOS domain name": "ECORP",
+        "DNS domain": "evilcorp.internal",
+        "FQDN": "DC01.evilcorp.internal",
+        "Derived membership": "domain member",
+        "Derived domain": "ECORP"
+    },
+    "sessions": {
+        "sessions_possible": true,
+        "null": true,
+        "password": true,
+        "Kerberos": false,
+        "NTLM": false,
+        "guest": false
+    },
+    "rpc_domain_info": {
+        "Domain": "ECORP",
+        "Domain SID": "S-1-5-21-3848142453-3361309039-4193380055",
+        "Membership": "domain member"
+    },
+    "os_info": {
+        "OS": "Windows Server 2022 Standard Evaluation 20348",
+        "OS version": "10.0",
+        "OS release": "",
+        "OS build": "20348",
+        "Native OS": "Windows Server 2022 Standard Evaluation 20348",
+        "Native LAN manager": "Windows Server 2022 Standard Evaluation 6.3",
+        "Platform id": "500",
+        "Server type": "0x84102b",
+        "Server type string": "Wk Sv PDC Tim NT LMB"
+    },
+    "users": {
+        "500": {
+            "username": "Administrator",
+            "name": "(null)",
+            "acb": "0x00000210",
+            "description": "Built-in account for administering the computer/domain"
+        },
+        "501": {
+            "username": "Guest",
+            "name": "(null)",
+            "acb": "0x00000215",
+            "description": "Built-in account for guest access to the computer/domain"
+        },
+        "502": {
+            "username": "krbtgt",
+            "name": "(null)",
+            "acb": "0x00000011",
+            "description": "Key Distribution Center Service Account"
+        },
+        "1112": {
+            "username": "dokafor",
+            "name": "Daniel Okafor",
+            "acb": "0x00020010",
+            "description": "(null)"
+        },
+        "1113": {
+            "username": "psharma",
+            "name": "Priya Sharma",
+            "acb": "0x00020010",
+            "description": "(null)"
+        },
+        "1114": {
+            "username": "mwong",
+            "name": "Mei Wong",
+            "acb": "0x00020010",
+            "description": "(null)"
+        },
+        "1115": {
+            "username": "ltremblay",
+            "name": "Lucas Tremblay",
+            "acb": "0x00020010",
+            "description": "(null)"
+        },
+        "1116": {
+            "username": "fhaddad",
+            "name": "Fatima Haddad",
+            "acb": "0x00020010",
+            "description": "(null)"
+        },
+        "1117": {
+            "username": "ogallagher",
+            "name": "Owen Gallagher",
+            "acb": "0x00020010",
+            "description": "(null)"
+        },
+        "1118": {
+            "username": "smarquez",
+            "name": "Sofia Marquez",
+            "acb": "0x00020010",
+            "description": "(null)"
+        },
+        "1119": {
+            "username": "rmenon",
+            "name": "Rajiv Menon",
+            "acb": "0x00020010",
+            "description": "(null)"
+        },
+        "1120": {
+            "username": "acosta",
+            "name": "Ana Costa",
+            "acb": "0x00020010",
+            "description": "(null)"
+        },
+        "1121": {
+            "username": "cbergeron",
+            "name": "Chloe Bergeron",
+            "acb": "0x00020010",
+            "description": "(null)"
+        },
+        "1122": {
+            "username": "gnakamura",
+            "name": "Grace Nakamura",
+            "acb": "0x00020010",
+            "description": "(null)"
+        },
+        "1123": {
+            "username": "ebrooks",
+            "name": "Ethan Brooks",
+            "acb": "0x00020010",
+            "description": "(null)"
+        },
+        "1124": {
+            "username": "jchen",
+            "name": "Jason Chen",
+            "acb": "0x00000010",
+            "description": "(null)"
+        },
+        "1125": {
+            "username": "mbell",
+            "name": "Marcus Bell",
+            "acb": "0x00020010",
+            "description": "(null)"
+        },
+        "1126": {
+            "username": "arahman",
+            "name": "Aisha Rahman",
+            "acb": "0x00020010",
+            "description": "(null)"
+        },
+        "1127": {
+            "username": "tnowak",
+            "name": "Tomasz Nowak",
+            "acb": "0x00020010",
+            "description": "(null)"
+        },
+        "1128": {
+            "username": "hschultz",
+            "name": "Hannah Schultz",
+            "acb": "0x00020010",
+            "description": "(null)"
+        },
+        "1129": {
+            "username": "kduarte",
+            "name": "Kevin Duarte",
+            "acb": "0x00020010",
+            "description": "(null)"
+        },
+        "1130": {
+            "username": "efraser",
+            "name": "Emily Fraser",
+            "acb": "0x00020010",
+            "description": "(null)"
+        },
+        "1131": {
+            "username": "mkhan",
+            "name": "Mohammed Khan",
+            "acb": "0x00000010",
+            "description": "(null)"
+        },
+        "1132": {
+            "username": "npatel",
+            "name": "Noah Patel",
+            "acb": "0x00020010",
+            "description": "(null)"
+        },
+        "1133": {
+            "username": "iroy",
+            "name": "Isabelle Roy",
+            "acb": "0x00020010",
+            "description": "(null)"
+        },
+        "1134": {
+            "username": "lconnolly",
+            "name": "Liam Connolly",
+            "acb": "0x00020010",
+            "description": "(null)"
+        },
+        "1135": {
+            "username": "zahmed",
+            "name": "Zara Ahmed",
+            "acb": "0x00020010",
+            "description": "(null)"
+        },
+        "1136": {
+            "username": "bkowalski",
+            "name": "Ben Kowalski",
+            "acb": "0x00020010",
+            "description": "(null)"
+        },
+        "1137": {
+            "username": "svc-nessus",
+            "name": "(null)",
+            "acb": "0x00000211",
+            "description": "Nessus credentialed scans. Disabled except during approved scan windows."
+        },
+        "1138": {
+            "username": "lab.lockouttest",
+            "name": "(null)",
+            "acb": "0x00000210",
+            "description": "Lab test account: only target of the failed-logon burst test."
+        }
+    },
+    "groups": {
+        "517": {
+            "groupname": "Cert Publishers",
+            "type": "local"
+        },
+        "553": {
+            "groupname": "RAS and IAS Servers",
+            "type": "local"
+        },
+        "571": {
+            "groupname": "Allowed RODC Password Replication Group",
+            "type": "local"
+        },
+        "572": {
+            "groupname": "Denied RODC Password Replication Group",
+            "type": "local"
+        },
+        "1101": {
+            "groupname": "DnsAdmins",
+            "type": "local"
+        },
+        "1103": {
+            "groupname": "DHCP Users",
+            "type": "local"
+        },
+        "1104": {
+            "groupname": "DHCP Administrators",
+            "type": "local"
+        },
+        "1109": {
+            "groupname": "DL-FinanceShare-RW",
+            "type": "local"
+        },
+        "1110": {
+            "groupname": "DL-FinanceShare-R",
+            "type": "local"
+        },
+        "549": {
+            "groupname": "Server Operators",
+            "type": "builtin"
+        },
+        "548": {
+            "groupname": "Account Operators",
+            "type": "builtin"
+        },
+        "554": {
+            "groupname": "Pre-Windows 2000 Compatible Access",
+            "type": "builtin"
+        },
+        "557": {
+            "groupname": "Incoming Forest Trust Builders",
+            "type": "builtin"
+        },
+        "560": {
+            "groupname": "Windows Authorization Access Group",
+            "type": "builtin"
+        },
+        "561": {
+            "groupname": "Terminal Server License Servers",
+            "type": "builtin"
+        },
+        "544": {
+            "groupname": "Administrators",
+            "type": "builtin"
+        },
+        "545": {
+            "groupname": "Users",
+            "type": "builtin"
+        },
+        "546": {
+            "groupname": "Guests",
+            "type": "builtin"
+        },
+        "550": {
+            "groupname": "Print Operators",
+            "type": "builtin"
+        },
+        "551": {
+            "groupname": "Backup Operators",
+            "type": "builtin"
+        },
+        "552": {
+            "groupname": "Replicator",
+            "type": "builtin"
+        },
+        "555": {
+            "groupname": "Remote Desktop Users",
+            "type": "builtin"
+        },
+        "556": {
+            "groupname": "Network Configuration Operators",
+            "type": "builtin"
+        },
+        "558": {
+            "groupname": "Performance Monitor Users",
+            "type": "builtin"
+        },
+        "559": {
+            "groupname": "Performance Log Users",
+            "type": "builtin"
+        },
+        "562": {
+            "groupname": "Distributed COM Users",
+            "type": "builtin"
+        },
+        "568": {
+            "groupname": "IIS_IUSRS",
+            "type": "builtin"
+        },
+        "569": {
+            "groupname": "Cryptographic Operators",
+            "type": "builtin"
+        },
+        "573": {
+            "groupname": "Event Log Readers",
+            "type": "builtin"
+        },
+        "574": {
+            "groupname": "Certificate Service DCOM Access",
+            "type": "builtin"
+        },
+        "575": {
+            "groupname": "RDS Remote Access Servers",
+            "type": "builtin"
+        },
+        "576": {
+            "groupname": "RDS Endpoint Servers",
+            "type": "builtin"
+        },
+        "577": {
+            "groupname": "RDS Management Servers",
+            "type": "builtin"
+        },
+        "578": {
+            "groupname": "Hyper-V Administrators",
+            "type": "builtin"
+        },
+        "579": {
+            "groupname": "Access Control Assistance Operators",
+            "type": "builtin"
+        },
+        "580": {
+            "groupname": "Remote Management Users",
+            "type": "builtin"
+        },
+        "582": {
+            "groupname": "Storage Replica Administrators",
+            "type": "builtin"
+        },
+        "498": {
+            "groupname": "Enterprise Read-only Domain Controllers",
+            "type": "domain"
+        },
+        "512": {
+            "groupname": "Domain Admins",
+            "type": "domain"
+        },
+        "513": {
+            "groupname": "Domain Users",
+            "type": "domain"
+        },
+        "514": {
+            "groupname": "Domain Guests",
+            "type": "domain"
+        },
+        "515": {
+            "groupname": "Domain Computers",
+            "type": "domain"
+        },
+        "516": {
+            "groupname": "Domain Controllers",
+            "type": "domain"
+        },
+        "518": {
+            "groupname": "Schema Admins",
+            "type": "domain"
+        },
+        "519": {
+            "groupname": "Enterprise Admins",
+            "type": "domain"
+        },
+        "520": {
+            "groupname": "Group Policy Creator Owners",
+            "type": "domain"
+        },
+        "521": {
+            "groupname": "Read-only Domain Controllers",
+            "type": "domain"
+        },
+        "522": {
+            "groupname": "Cloneable Domain Controllers",
+            "type": "domain"
+        },
+        "525": {
+            "groupname": "Protected Users",
+            "type": "domain"
+        },
+        "526": {
+            "groupname": "Key Admins",
+            "type": "domain"
+        },
+        "527": {
+            "groupname": "Enterprise Key Admins",
+            "type": "domain"
+        },
+        "1102": {
+            "groupname": "DnsUpdateProxy",
+            "type": "domain"
+        },
+        "1105": {
+            "groupname": "GG-Finance-Staff",
+            "type": "domain"
+        },
+        "1106": {
+            "groupname": "GG-HR-Staff",
+            "type": "domain"
+        },
+        "1107": {
+            "groupname": "GG-IT-Staff",
+            "type": "domain"
+        },
+        "1108": {
+            "groupname": "GG-Sales-Staff",
+            "type": "domain"
+        },
+        "1111": {
+            "groupname": "helpdesk",
+            "type": "domain"
+        }
+    },
+    "shares": {
+        "ADMIN$": {
+            "type": "Disk",
+            "comment": "Remote Admin",
+            "access": {
+                "mapping": "denied",
+                "listing": "n/a"
+            }
+        },
+        "C$": {
+            "type": "Disk",
+            "comment": "Default share",
+            "access": {
+                "mapping": "denied",
+                "listing": "n/a"
+            }
+        },
+        "Finance": {
+            "type": "Disk",
+            "comment": "",
+            "access": {
+                "mapping": "ok",
+                "listing": "denied"
+            }
+        },
+        "IPC$": {
+            "type": "IPC",
+            "comment": "Remote IPC",
+            "access": {
+                "mapping": "ok",
+                "listing": "not supported"
+            }
+        },
+        "NETLOGON": {
+            "type": "Disk",
+            "comment": "Logon server share",
+            "access": {
+                "mapping": "ok",
+                "listing": "ok"
+            }
+        },
+        "Public": {
+            "type": "Disk",
+            "comment": "",
+            "access": {
+                "mapping": "ok",
+                "listing": "ok"
+            }
+        },
+        "SYSVOL": {
+            "type": "Disk",
+            "comment": "Logon server share",
+            "access": {
+                "mapping": "ok",
+                "listing": "ok"
+            }
+        }
+    },
+    "policy": {
+        "Domain password information": {
+            "Password history length": 24,
+            "Minimum password length": 7,
+            "Minimum password age": "1 day 4 minutes",
+            "Maximum password age": "41 days 23 hours 53 minutes",
+            "Password properties": [
+                {
+                    "DOMAIN_PASSWORD_COMPLEX": true
+                },
+                {
+                    "DOMAIN_PASSWORD_NO_ANON_CHANGE": false
+                },
+                {
+                    "DOMAIN_PASSWORD_NO_CLEAR_CHANGE": false
+                },
+                {
+                    "DOMAIN_PASSWORD_LOCKOUT_ADMINS": false
+                },
+                {
+                    "DOMAIN_PASSWORD_PASSWORD_STORE_CLEARTEXT": false
+                },
+                {
+                    "DOMAIN_PASSWORD_REFUSE_PASSWORD_CHANGE": false
+                }
+            ]
+        },
+        "Domain lockout information": {
+            "Lockout observation window": "30 minutes",
+            "Lockout duration": "30 minutes",
+            "Lockout threshold": "None"
+        },
+        "Domain logoff information": {
+            "Force logoff time": "not set"
+        }
+    },
+    "printers": {},
+    "errors": {
+        "sessions": {
+            "enum_sessions": [
+                "Could not establish guest session: STATUS_LOGON_FAILURE"
+            ]
+        }
+    }
+}

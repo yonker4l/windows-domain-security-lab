@@ -1,0 +1,4 @@
+KALI01 terminal (kali@kali), 2026-11-27 ~20:03, after passwd (password not recorded):
+$ id
+uid=1000(kali) gid=1000(kali) groups=1000(kali),4(adm),20(dialout),24(cdrom),25(floppy),27(sudo),29(audio),30(dip),44(video),46(plugdev),100(users),101(scanner),111(wireshark),115(kaboxer),964(vboxsf),981(bluetooth),989(netdev),999(lpadmin)
+Note: already in group vboxsf (964) so the usermod step in 2.11 is not needed.

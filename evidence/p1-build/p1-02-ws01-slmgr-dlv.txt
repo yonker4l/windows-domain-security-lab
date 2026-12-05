@@ -1,0 +1,19 @@
+﻿Software licensing service version: 10.0.26100.9457
+
+Name: Windows(R), EnterpriseEval edition
+Description: Windows(R) Operating System, TIMEBASED_EVAL channel
+Activation ID: [REDACTED]
+Application ID: 55c92734-d682-4d71-983e-d6ec3f16059f
+Extended PID: [REDACTED]
+Product Key Channel: Retail:TB:Eval
+Installation ID: [REDACTED]
+Use License URL: https://activation-v2.sls.microsoft.com/SLActivateProduct/SLActivateProduct.asmx?configextension=Retail
+Validation URL: https://validation-v2.sls.microsoft.com/SLWGA/slwga.asmx
+Partial Product Key: [REDACTED]
+License Status: Licensed
+Timebased activation expiration: 129490 minute(s) (90 day(s))
+Remaining Windows rearm count: 2
+Remaining SKU rearm count: 2
+Trusted time: 2026-11-27 4:40:56 PM
+
+

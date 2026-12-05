@@ -1,0 +1,19 @@
+    
+Ethernet:
+Node IpAddress: [10.10.10.101] Scope Id: []
+
+           NetBIOS Remote Machine Name Table
+
+       Name               Type         Status
+    ---------------------------------------------
+    DC01           <00>  UNIQUE      Registered 
+    ECORP          <00>  GROUP       Registered 
+    ECORP          <1C>  GROUP       Registered 
+    DC01           <20>  UNIQUE      Registered 
+    ECORP          <1E>  GROUP       Registered 
+    ECORP          <1B>  UNIQUE      Registered 
+    ECORP          <1D>  UNIQUE      Registered 
+    __MSBROWSE__<01>  GROUP       Registered 
+
+    MAC Address = 08-00-27-04-C2-97
+

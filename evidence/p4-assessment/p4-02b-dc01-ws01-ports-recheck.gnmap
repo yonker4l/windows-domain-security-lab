@@ -1,0 +1,6 @@
+# Nmap 7.991 scan initiated Tue Dec  1 13:38:25 2026 as: /usr/lib/nmap/nmap -sS -p 135,139,445,389 -oA /media/sf_evidence/p4/p4-02b-dc01-ws01-ports-recheck 10.10.10.10,101
+Host: 10.10.10.10 (DC01.evilcorp.internal)	Status: Up
+Host: 10.10.10.10 (DC01.evilcorp.internal)	Ports: 135/open/tcp//msrpc///, 139/open/tcp//netbios-ssn///, 389/open/tcp//ldap///, 445/open/tcp//microsoft-ds///
+Host: 10.10.10.101 (WS01.evilcorp.internal)	Status: Up
+Host: 10.10.10.101 (WS01.evilcorp.internal)	Ports: 135/open/tcp//msrpc///, 139/open/tcp//netbios-ssn///, 389/filtered/tcp//ldap///, 445/open/tcp//microsoft-ds///
+# Nmap done at Tue Dec  1 13:38:27 2026 -- 2 IP addresses (2 hosts up) scanned in 1.50 seconds

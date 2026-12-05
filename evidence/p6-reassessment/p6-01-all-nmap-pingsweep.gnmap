@@ -1,0 +1,7 @@
+# Nmap 7.991 scan initiated Tue Dec  1 23:49:58 2026 as: /usr/lib/nmap/nmap -sn -oA /media/sf_evidence/p6/p6-01-all-nmap-pingsweep 10.10.10.0/24
+Host: 10.10.10.1 ()	Status: Up
+Host: 10.10.10.10 (DC01.evilcorp.internal)	Status: Up
+Host: 10.10.10.20 (siem01.evilcorp.internal)	Status: Up
+Host: 10.10.10.101 (WS01.evilcorp.internal)	Status: Up
+Host: 10.10.10.50 (kali01.evilcorp.internal)	Status: Up
+# Nmap done at Tue Dec  1 23:50:00 2026 -- 256 IP addresses (5 hosts up) scanned in 1.95 seconds

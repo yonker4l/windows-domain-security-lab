@@ -1,0 +1,127 @@
+PHASE 0:
+
+0.1:
+PS C:\Users\[REDACTED]> $dg = Get-CimInstance -Namespace root\Microsoft\Windows\DeviceGuard -ClassName Win32_DeviceGuard
+PS C:\Users\[REDACTED]> $dg | Select-Object VirtualizationBasedSecurityStatus, SecurityServicesRunning
+
+VirtualizationBasedSecurityStatus SecurityServicesRunning
+--------------------------------- -----------------------
+                                2 {2, 5}
+
+
+PS C:\Users\[REDACTED]> Confirm-SecureBootUEFI
+True
+PS C:\Users\[REDACTED]> Get-Tpm | Select-Object TpmPresent, TpmReady
+
+TpmPresent TpmReady
+---------- --------
+      True     True
+
+
+PS C:\Users\[REDACTED]> manage-bde -status C: | Select-String "Protection Status|Key Protectors|TPM And PIN"
+
+    Protection Status:    Protection On
+    Key Protectors:
+        TPM And PIN
+
+0.2:
+PS C:\Users\[REDACTED]> Get-WindowsOptionalFeature -Online -FeatureName HypervisorPlatform | Select-Object FeatureName, State
+
+
+FeatureName          State
+-----------          -----
+HypervisorPlatform Enabled
+
+0.3:
+PS C:\Users\[REDACTED]> Get-Volume -DriveLetter C | Select-Object @{n='FreeGB';e={[int]($_.SizeRemaining/1GB)}}
+
+FreeGB
+------
+   514
+
+
+PS C:\Users\[REDACTED]> [int]((Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory/1GB)
+31
+PS C:\Users\[REDACTED]> New-Item -ItemType Directory -Force C:\Lab\iso, C:\Lab\vms, C:\Lab\tools, C:\Lab\repo
+
+
+    Directory: C:\Lab
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        2026-11-17   5:32 PM                iso
+d-----        2026-11-17   5:32 PM                vms
+d-----        2026-11-17   5:32 PM                tools
+d-----        2026-11-17   5:32 PM                repo
+
+
+PS C:\Users\[REDACTED]> "DC01","WS01","KALI01" | ForEach-Object { New-Item -ItemType Directory -Force "C:\Lab\evidence-raw\$_" }
+
+
+    Directory: C:\Lab\evidence-raw
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        2026-11-17   5:32 PM                DC01
+d-----        2026-11-17   5:32 PM                WS01
+d-----        2026-11-17   5:32 PM                KALI01
+
+
+PS C:\Users\[REDACTED]> Get-ChildItem C:\Lab
+
+
+    Directory: C:\Lab
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        2026-11-17   5:32 PM                evidence-raw
+d-----        2026-11-17   5:32 PM                iso
+d-----        2026-11-17   5:32 PM                repo
+d-----        2026-11-17   5:32 PM                tools
+d-----        2026-11-17   5:32 PM                vms
+
+
+0.4:
+PS C:\Users\[REDACTED]> & "C:\Program Files\Oracle\VirtualBox\VBoxManage.exe" --version
+7.2.22r175245
+
+0.5:
+PS C:\Users\[REDACTED]> New-Item -ItemType Directory -Force C:\1c\P0\vms
+
+
+    Directory: C:\1c\P0
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        2026-11-17   5:42 PM                vms
+
+PS C:\Users\[REDACTED]> $vb = "C:\Program Files\Oracle\VirtualBox\VBoxManage.exe"
+PS C:\Users\[REDACTED]> & $vb natnetwork add --netname=LabNet --network=10.10.10.0/24 --dhcp=off --enable
+PS C:\Users\[REDACTED]> & $vb natnetwork start --netname=LabNet
+Oracle VirtualBox Command Line Management Interface Version 7.2.22
+Copyright (C) 2005-2026 Oracle and/or its affiliates
+
+VBoxManage.exe: error: Not enough parameters
+
+Usage:
+
+  VBoxManage natnetwork start <--netname=name>
+PS C:\Users\[REDACTED]> & $vb natnetwork list
+NAT Networks:
+
+Name:         LabNet
+Enabled:      Yes
+Network:      10.10.10.0/24
+Gateway:      10.10.10.1
+DHCP Server:  No
+IPv6:         No
+IPv6 Prefix:  fd17:625c:f037:2::/64
+IPv6 Default: No
+loopback mappings (ipv4)
+        127.0.0.1=2
+
+1 network found

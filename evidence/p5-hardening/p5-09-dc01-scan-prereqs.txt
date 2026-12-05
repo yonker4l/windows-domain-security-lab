@@ -1,0 +1,20 @@
+﻿
+Name       Enabled MemberOf
+----       ------- --------
+svc-nessus   False {}      
+
+
+
+SamAccountName
+--------------
+adm-jchen     
+
+
+
+SamAccountName   
+--------------   
+Domain Admins    
+Enterprise Admins
+Administrator    
+
+

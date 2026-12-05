@@ -1,0 +1,23 @@
+﻿
+   NetBIOS over Tcpip. . . . . . . . : Disabled
+
+
+
+EnableMulticast
+---------------
+              0
+
+
+Shared resources at \\DC01
+
+
+
+Share name  Type  Used as  Comment              
+
+-------------------------------------------------------------------------------
+Finance     Disk                                
+NETLOGON    Disk           Logon server share   
+Public      Disk                                
+SYSVOL      Disk           Logon server share   
+The command completed successfully.
+

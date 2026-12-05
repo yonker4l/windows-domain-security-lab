@@ -1,0 +1,16 @@
+Host PowerShell (VBoxManage), 2026-12-02, all four VMs powered off (list runningvms printed nothing).
+
+Before: snapshot trees (current state = *)
+DC01   : 00-clean-os > 10-domain-built > 20-monitoring > before *
+WS01   : 00-clean-os > 10-domain-built > 20-monitoring > before *
+SIEM01 : 20-monitoring > before *
+KALI01 : 20-monitoring > before *   (one 'before' only, UUID bfe7d020-6b5c-4e6f-92dd-32b995ba43b4; {ec15bc78-928a-4bc7-b212-b12250d9a1c8} not listed, nothing deleted)
+
+Command: VBoxManage snapshot <vm> take after --description "Hardened state, Phase 6 re-scan done, passwords rotated, all VMs off, <host time>"
+Result (snapshot UUIDs):
+DC01   0efabd9b-97e7-46de-a71d-7b5199ce539b
+WS01   3135c0e6-db34-4f6b-8da4-d5711e3f4d97
+SIEM01 c3518f07-5ff1-4b6e-a028-47be8f3d9ee4
+KALI01 886ecae0-609d-4031-b32a-8dbc96c2a04f
+
+After: 'snapshot <vm> list' shows 'after' as the current snapshot (*) on all four VMs.

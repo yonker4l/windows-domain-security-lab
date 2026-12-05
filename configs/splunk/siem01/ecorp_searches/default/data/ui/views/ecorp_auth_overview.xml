@@ -1,0 +1,72 @@
+<form version="1.1" theme="light">
+  <label>E Corp - Authentication and Change Overview</label>
+  <description>Lab dashboard: failed authentication, lockouts, privileged changes and scanner footprint (evilcorp.internal).</description>
+  <fieldset submitButton="false">
+    <input type="time" token="t">
+      <label>Time range</label>
+      <default>
+        <earliest>-24h@h</earliest>
+        <latest>now</latest>
+      </default>
+    </input>
+  </fieldset>
+  <row>
+    <panel>
+      <title>Failed authentications by event type (5 min)</title>
+      <chart>
+        <search>
+          <query>index=wineventlog (EventCode=4625 OR EventCode=4771 OR (EventCode=4776 Status!="0x0")) | timechart span=5m count BY EventCode</query>
+          <earliest>$t.earliest$</earliest>
+          <latest>$t.latest$</latest>
+        </search>
+        <option name="charting.chart">column</option>
+        <option name="charting.chart.stackMode">stacked</option>
+      </chart>
+    </panel>
+    <panel>
+      <title>Top accounts by failures</title>
+      <table>
+        <search>
+          <query>index=wineventlog (EventCode=4625 OR EventCode=4771 OR (EventCode=4776 Status!="0x0")) | eval account=lower(TargetUserName) | stats count AS failures BY account | sort - failures | head 10</query>
+          <earliest>$t.earliest$</earliest>
+          <latest>$t.latest$</latest>
+        </search>
+      </table>
+    </panel>
+  </row>
+  <row>
+    <panel>
+      <title>Account lockouts (4740) with caller computer</title>
+      <table>
+        <search>
+          <query>index=wineventlog EventCode=4740 | rename TargetUserName AS locked_account, TargetDomainName AS caller_computer | table _time locked_account caller_computer host | sort - _time</query>
+          <earliest>$t.earliest$</earliest>
+          <latest>$t.latest$</latest>
+        </search>
+      </table>
+    </panel>
+    <panel>
+      <title>Privileged group changes</title>
+      <table>
+        <search>
+          <query>index=wineventlog EventCode IN (4728,4729,4732,4733,4756,4757) | search TargetUserName IN ("Domain Admins","Enterprise Admins","Schema Admins","Administrators","Protected Users") | eval change=if(in(EventCode,"4728","4732","4756"),"added","removed") | table _time change TargetUserName MemberName SubjectUserName | sort - _time</query>
+          <earliest>$t.earliest$</earliest>
+          <latest>$t.latest$</latest>
+        </search>
+      </table>
+    </panel>
+  </row>
+  <row>
+    <panel>
+      <title>Scanner footprint: events mentioning 10.10.10.50 (per minute)</title>
+      <chart>
+        <search>
+          <query>(index=wineventlog OR index=sysmon) "10.10.10.50" | timechart span=1m count BY EventCode</query>
+          <earliest>$t.earliest$</earliest>
+          <latest>$t.latest$</latest>
+        </search>
+        <option name="charting.chart">line</option>
+      </chart>
+    </panel>
+  </row>
+</form>

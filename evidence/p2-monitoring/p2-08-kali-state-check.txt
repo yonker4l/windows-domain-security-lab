@@ -1,0 +1,65 @@
+== 2.11 state check 2026-11-29 21:09:22 MST ==
+-- hostname
+kali01
+-- ip eth0
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    inet 10.10.10.50/24 brd 10.10.10.255 scope global noprefixroute eth0
+       valid_lft forever preferred_lft forever
+-- route
+default via 10.10.10.1 dev eth0 proto static metric 100 
+10.10.10.0/24 dev eth0 proto kernel scope link src 10.10.10.50 metric 100 
+-- device status
+eth0:connected:labnet-static
+lo:connected (externally):lo
+-- connection
+manual
+10.10.10.50/24
+10.10.10.1
+10.10.10.10
+disabled
+
+manual
+10.10.10.50/24
+10.10.10.1
+10.10.10.10
+disabled
+-- ping gateway
+PING 10.10.10.1 (10.10.10.1) 56(84) bytes of data.
+64 bytes from 10.10.10.1: icmp_seq=1 ttl=64 time=0.885 ms
+64 bytes from 10.10.10.1: icmp_seq=2 ttl=64 time=0.297 ms
+
+--- 10.10.10.1 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1001ms
+rtt min/avg/max/mdev = 0.297/0.591/0.885/0.294 ms
+-- ping dc01
+PING 10.10.10.10 (10.10.10.10) 56(84) bytes of data.
+64 bytes from 10.10.10.10: icmp_seq=1 ttl=128 time=1.31 ms
+64 bytes from 10.10.10.10: icmp_seq=2 ttl=128 time=0.682 ms
+
+--- 10.10.10.10 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1001ms
+rtt min/avg/max/mdev = 0.682/0.994/1.306/0.312 ms
+-- ping internet
+PING 1.1.1.1 (1.1.1.1) 56(84) bytes of data.
+64 bytes from 1.1.1.1: icmp_seq=1 ttl=59 time=2.91 ms
+64 bytes from 1.1.1.1: icmp_seq=2 ttl=59 time=2.98 ms
+
+--- 1.1.1.1 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1001ms
+rtt min/avg/max/mdev = 2.905/2.942/2.979/0.037 ms
+-- dns dc01
+10.10.10.10     dc01.evilcorp.internal
+-- tools
+Nmap version 7.991 ( https://nmap.org )
+/usr/bin/enum4linux
+/usr/bin/enum4linux-ng
+/usr/bin/smbclient
+-- time
+                Time zone: America/Vancouver (MST, -0700)
+System clock synchronized: no
+[Time]
+NTP=10.10.10.10
+-- upgradable pkgs
+0
+-- shared folder
+drwxrwx--- 1 root vboxsf 4096 Nov 29 21:04 /media/sf_evidence

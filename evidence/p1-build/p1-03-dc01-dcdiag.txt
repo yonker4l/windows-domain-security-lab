@@ -1,0 +1,18 @@
+﻿         An error event occurred.  EventID: 0x80001778
+
+            Time Generated: 11/23/2026   16:55:36
+
+            Event String:
+
+            The previous system shutdown at 12:34:28 PM on 11/22/2026 was unexpected.
+
+         An error event occurred.  EventID: 0x00000029
+
+            Time Generated: 11/23/2026   16:55:26
+
+            Event String:
+
+            The system has rebooted without cleanly shutting down first. This error could be caused if the system stopped responding, crashed, or lost power unexpectedly.
+
+         ......................... DC01 failed test SystemLog
+

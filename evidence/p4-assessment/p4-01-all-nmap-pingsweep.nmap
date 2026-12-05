@@ -1,0 +1,13 @@
+# Nmap 7.991 scan initiated Mon Nov 30 00:40:20 2026 as: /usr/lib/nmap/nmap -sn -oA /-01-all-nmap-pingsweep 10.10.10.0/24
+Nmap scan report for 10.10.10.1
+Host is up (0.0048s latency).
+MAC Address: 52:54:00:12:35:00 (QEMU virtual NIC)
+Nmap scan report for 10.10.10.20
+Host is up (0.0044s latency).
+MAC Address: 08:00:27:E4:AA:B7 (Oracle VirtualBox virtual NIC)
+Nmap scan report for 10.10.10.101
+Host is up (0.0051s latency).
+MAC Address: 08:00:27:6C:9F:74 (Oracle VirtualBox virtual NIC)
+Nmap scan report for 10.10.10.50
+Host is up.
+# Nmap done at Mon Nov 30 00:40:31 2026 -- 256 IP addresses (4 hosts up) scanned in 11.00 seconds

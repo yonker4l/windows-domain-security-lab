@@ -1,0 +1,6 @@
+﻿
+Name                EnabledScopes                                                                                      
+----                -------------                                                                                      
+Recycle Bin Feature {CN=Partitions,CN=Configuration,DC=evilcorp,DC=internal, CN=NTDS Settings,CN=DC01,CN=Servers,CN=...
+
+

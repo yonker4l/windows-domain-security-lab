@@ -1,0 +1,6 @@
+﻿
+IPAddress            ScopeId              ClientId             Name                 Type                 Description         
+---------            -------              --------             ----                 ----                 -----------         
+10.10.10.101         10.10.10.0           08-00-27-6c-9f-74    WS01                 Both                 E Corp workstation  
+
+

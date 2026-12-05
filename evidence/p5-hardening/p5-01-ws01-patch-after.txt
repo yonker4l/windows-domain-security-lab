@@ -1,0 +1,17 @@
+﻿
+OsName                                     OsVersion  OsBuildNumber
+------                                     ---------  -------------
+Microsoft Windows 11 Enterprise Evaluation 10.0.26300 26300        
+
+
+UBR: 9974
+
+Source        Description      HotFixID      InstalledBy          InstalledOn               
+------        -----------      --------      -----------          -----------               
+WS01          Security Update  KB5132061     NT AUTHORITY\SYSTEM  2026-12-02 12:00:00 AM    
+WS01          Security Update  KB5132688     NT AUTHORITY\SYSTEM  2026-12-02 12:00:00 AM    
+WS01          Update           KB5127694     NT AUTHORITY\SYSTEM  2026-12-02 12:00:00 AM    
+WS01          Update           KB5121794     NT AUTHORITY\SYSTEM  2026-12-02 12:00:00 AM    
+WS01          Security Update  KB5124007                          2026-09-13 12:00:00 AM    
+
+

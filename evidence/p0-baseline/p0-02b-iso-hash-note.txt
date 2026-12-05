@@ -1,0 +1,11 @@
+p0-02b ISO integrity note (written 2026-12-02)
+
+Hashes of the four downloads are in p0-02-download-hashes.txt (Get-FileHash SHA256, computed locally).
+
+Comparison against a vendor-published value:
+- ubuntu-24.04.5-live-server-amd64.iso : NOT compared in this note.
+- kali-linux-2026.3-virtualbox-amd64.7z : NOT compared in this note.
+- SERVER_EVAL_x64FRE_en-us.iso (Windows Server 2022 eval) : no official checksum located. A Microsoft Tech Community thread (2024-05-18, richie3791) reports none found on Microsoft's site; this is a user report, not proof that none exists. Not compared.
+- Windows 11 Enterprise eval ISO (26300.9457...): not compared. The Evaluation Center download page (viewed 2026-12-02) has no hash table and links to a "how to verify the authenticity of a Windows 11 ISO file" page (https://go.microsoft.com/fwlink/?LinkId=2382606), which was not opened. Microsoft publishes hash PDFs for some other eval ISOs, so "no published hash" must NOT be claimed for this one.
+
+Not recorded here: the download source and date of each file (add from your notes if you have them). No integrity claim is made for the two Microsoft ISOs beyond the local hashes above.

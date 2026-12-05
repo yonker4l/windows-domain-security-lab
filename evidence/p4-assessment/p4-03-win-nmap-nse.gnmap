@@ -1,0 +1,6 @@
+# Nmap 7.991 scan initiated Mon Nov 30 08:23:06 2026 as: /usr/lib/nmap/nmap -sS -p 139,389,445,3389 --script smb-protocols,smb2-security-mode,smb-os-discovery,ldap-rootdse,rdp-ntlm-info -oA /-03-win-nmap-nse 10.10.10.10,101
+Host: 10.10.10.10 (DC01.evilcorp.internal)	Status: Up
+Host: 10.10.10.10 (DC01.evilcorp.internal)	Ports: 139/open/tcp//netbios-ssn///, 389/open/tcp//ldap//Microsoft Windows Active Directory LDAP (Domain: evilcorp.internal, Site: Default-First-Site-Name)/, 445/open/tcp//microsoft-ds//Windows Server 2022 Standard Evaluation 20348 microsoft-ds/, 3389/filtered/tcp//ms-wbt-server///
+Host: 10.10.10.101 (WS01.evilcorp.internal)	Status: Up
+Host: 10.10.10.101 (WS01.evilcorp.internal)	Ports: 139/filtered/tcp//netbios-ssn///, 389/filtered/tcp//ldap///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///
+# Nmap done at Mon Nov 30 08:23:07 2026 -- 2 IP addresses (2 hosts up) scanned in 1.45 seconds

@@ -1,0 +1,8 @@
+Captured: 2026-11-27 ~19:06 (WS01, PowerShell in Downloads)
+File: splunkforwarder-10.6.2.5-b07ce3b48d58-windows-x64.msi (379.85 MB), from splunk.com
+Published SHA-512: c2642f25f444b9fc9164d7391718ed8a0eabd7f9fbfb6c47e75f203e7fb3262cdb519c94f6c5643b7c574d34723ff4d54a91f55d553603a0da37d9737ef30242
+(Get-FileHash ... -Algorithm SHA512).Hash.ToLower() -eq "<published>"
+True
+Installer defaults: on-premises Splunk Enterprise instance, run as Splunk virtual account, C:\Program Files\SplunkUniversalForwarder.
+Deployment Server and Receiving Indexer left blank (ecorp_inputs/outputs.conf sets the indexer).
+Version note: guide named 10.6.1.1; used 10.6.2.5 to match SIEM01 (not the buggy 10.4.2).

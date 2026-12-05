@@ -1,0 +1,140 @@
+# Nmap 7.991 scan initiated Mon Nov 30 08:23:06 2026 as: /usr/lib/nmap/nmap -sS -p 139,389,445,3389 --script smb-protocols,smb2-security-mode,smb-os-discovery,ldap-rootdse,rdp-ntlm-info -oA /-03-win-nmap-nse 10.10.10.10,101
+Nmap scan report for DC01.evilcorp.internal (10.10.10.10)
+Host is up (0.0051s latency).
+
+PORT     STATE    SERVICE
+139/tcp  open     netbios-ssn
+389/tcp  open     ldap
+| ldap-rootdse: 
+| LDAP Results
+|   <ROOT>
+|       domainFunctionality: 7
+|       forestFunctionality: 7
+|       domainControllerFunctionality: 7
+|       rootDomainNamingContext: DC=evilcorp,DC=internal
+|       ldapServiceName: evilcorp.internal:dc01$@EVILCORP.INTERNAL
+|       isGlobalCatalogReady: TRUE
+|       supportedSASLMechanisms: GSSAPI
+|       supportedSASLMechanisms: GSS-SPNEGO
+|       supportedSASLMechanisms: EXTERNAL
+|       supportedSASLMechanisms: DIGEST-MD5
+|       supportedLDAPVersion: 3
+|       supportedLDAPVersion: 2
+|       supportedLDAPPolicies: MaxPoolThreads
+|       supportedLDAPPolicies: MaxPercentDirSyncRequests
+|       supportedLDAPPolicies: MaxDatagramRecv
+|       supportedLDAPPolicies: MaxReceiveBuffer
+|       supportedLDAPPolicies: InitRecvTimeout
+|       supportedLDAPPolicies: MaxConnections
+|       supportedLDAPPolicies: MaxConnIdleTime
+|       supportedLDAPPolicies: MaxPageSize
+|       supportedLDAPPolicies: MaxBatchReturnMessages
+|       supportedLDAPPolicies: MaxQueryDuration
+|       supportedLDAPPolicies: MaxDirSyncDuration
+|       supportedLDAPPolicies: MaxTempTableSize
+|       supportedLDAPPolicies: MaxResultSetSize
+|       supportedLDAPPolicies: MinResultSets
+|       supportedLDAPPolicies: MaxResultSetsPerConn
+|       supportedLDAPPolicies: MaxNotificationPerConn
+|       supportedLDAPPolicies: MaxValRange
+|       supportedLDAPPolicies: MaxValRangeTransitive
+|       supportedLDAPPolicies: ThreadMemoryLimit
+|       supportedLDAPPolicies: SystemMemoryLimitPercent
+|       supportedControl: 1.2.840.113556.1.4.319
+|       supportedControl: 1.2.840.113556.1.4.801
+|       supportedControl: 1.2.840.113556.1.4.473
+|       supportedControl: 1.2.840.113556.1.4.528
+|       supportedControl: 1.2.840.113556.1.4.417
+|       supportedControl: 1.2.840.113556.1.4.619
+|       supportedControl: 1.2.840.113556.1.4.841
+|       supportedControl: 1.2.840.113556.1.4.529
+|       supportedControl: 1.2.840.113556.1.4.805
+|       supportedControl: 1.2.840.113556.1.4.521
+|       supportedControl: 1.2.840.113556.1.4.970
+|       supportedControl: 1.2.840.113556.1.4.1338
+|       supportedControl: 1.2.840.113556.1.4.474
+|       supportedControl: 1.2.840.113556.1.4.1339
+|       supportedControl: 1.2.840.113556.1.4.1340
+|       supportedControl: 1.2.840.113556.1.4.1413
+|       supportedControl: 2.16.840.1.113730.3.4.9
+|       supportedControl: 2.16.840.1.113730.3.4.10
+|       supportedControl: 1.2.840.113556.1.4.1504
+|       supportedControl: 1.2.840.113556.1.4.1852
+|       supportedControl: 1.2.840.113556.1.4.802
+|       supportedControl: 1.2.840.113556.1.4.1907
+|       supportedControl: 1.2.840.113556.1.4.1948
+|       supportedControl: 1.2.840.113556.1.4.1974
+|       supportedControl: 1.2.840.113556.1.4.1341
+|       supportedControl: 1.2.840.113556.1.4.2026
+|       supportedControl: 1.2.840.113556.1.4.2064
+|       supportedControl: 1.2.840.113556.1.4.2065
+|       supportedControl: 1.2.840.113556.1.4.2066
+|       supportedControl: 1.2.840.113556.1.4.2090
+|       supportedControl: 1.2.840.113556.1.4.2205
+|       supportedControl: 1.2.840.113556.1.4.2204
+|       supportedControl: 1.2.840.113556.1.4.2206
+|       supportedControl: 1.2.840.113556.1.4.2211
+|       supportedControl: 1.2.840.113556.1.4.2239
+|       supportedControl: 1.2.840.113556.1.4.2255
+|       supportedControl: 1.2.840.113556.1.4.2256
+|       supportedControl: 1.2.840.113556.1.4.2309
+|       supportedControl: 1.2.840.113556.1.4.2330
+|       supportedControl: 1.2.840.113556.1.4.2354
+|       supportedCapabilities: 1.2.840.113556.1.4.800
+|       supportedCapabilities: 1.2.840.113556.1.4.1670
+|       supportedCapabilities: 1.2.840.113556.1.4.1791
+|       supportedCapabilities: 1.2.840.113556.1.4.1935
+|       supportedCapabilities: 1.2.840.113556.1.4.2080
+|       supportedCapabilities: 1.2.840.113556.1.4.2237
+|       subschemaSubentry: CN=Aggregate,CN=Schema,CN=Configuration,DC=evilcorp,DC=internal
+|       serverName: CN=DC01,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=evilcorp,DC=internal
+|       schemaNamingContext: CN=Schema,CN=Configuration,DC=evilcorp,DC=internal
+|       namingContexts: DC=evilcorp,DC=internal
+|       namingContexts: CN=Configuration,DC=evilcorp,DC=internal
+|       namingContexts: CN=Schema,CN=Configuration,DC=evilcorp,DC=internal
+|       namingContexts: DC=DomainDnsZones,DC=evilcorp,DC=internal
+|       namingContexts: DC=ForestDnsZones,DC=evilcorp,DC=internal
+|       isSynchronized: TRUE
+|       highestCommittedUSN: 53347
+|       dsServiceName: CN=NTDS Settings,CN=DC01,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=evilcorp,DC=internal
+|       dnsHostName: DC01.evilcorp.internal
+|       defaultNamingContext: DC=evilcorp,DC=internal
+|       currentTime: 20261130152307.0Z
+|_      configurationNamingContext: CN=Configuration,DC=evilcorp,DC=internal
+445/tcp  open     microsoft-ds
+3389/tcp filtered ms-wbt-server
+MAC Address: 08:00:27:04:C2:97 (Oracle VirtualBox virtual NIC)
+Service Info: Host: DC01; OS: Windows
+
+Host script results:
+| smb-protocols: 
+|   dialects: 
+|     NT LM 0.12 (SMBv1) [dangerous, but default]
+|     2.0.2
+|     2.1
+|     3.0
+|     3.0.2
+|_    3.1.1
+| smb-os-discovery: 
+|   OS: Windows Server 2022 Standard Evaluation 20348 (Windows Server 2022 Standard Evaluation 6.3)
+|   Computer name: DC01
+|   NetBIOS computer name: DC01\x00
+|   Domain name: evilcorp.internal
+|   Forest name: evilcorp.internal
+|   FQDN: DC01.evilcorp.internal
+|_  System time: 2026-11-30T07:23:07-08:00
+| smb2-security-mode: 
+|   3.1.1: 
+|_    Message signing enabled and required
+
+Nmap scan report for WS01.evilcorp.internal (10.10.10.101)
+Host is up (0.0044s latency).
+
+PORT     STATE    SERVICE
+139/tcp  filtered netbios-ssn
+389/tcp  filtered ldap
+445/tcp  filtered microsoft-ds
+3389/tcp filtered ms-wbt-server
+MAC Address: 08:00:27:6C:9F:74 (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Mon Nov 30 08:23:07 2026 -- 2 IP addresses (2 hosts up) scanned in 1.45 seconds

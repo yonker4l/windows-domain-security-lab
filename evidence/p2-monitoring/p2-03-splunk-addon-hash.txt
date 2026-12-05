@@ -1,0 +1,5 @@
+Captured: 2026-11-27 ~18:57 (WS01, PowerShell in Downloads)
+File: splunk-add-on-for-microsoft-windows_1200.spl (235 KB), from Splunkbase app 742, version 12.0.0 per filename
+Published SHA-256: 685971810d9e5dfa0db2b9737feb6aaee07957b79fdd3aef62329c7fdcb49723
+(Get-FileHash ... -Algorithm SHA256).Hash.ToLower() -eq "<published>"
+True

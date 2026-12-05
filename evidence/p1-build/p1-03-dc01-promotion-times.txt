@@ -1,0 +1,7 @@
+﻿dcpromo.log first line:
+11/22/2026 12:10:08 [INFO] Promotion request for domain controller of new domain
+dcpromo.log last written:
+
+Sunday, November 22, 2026 12:10:52 PM
+
+

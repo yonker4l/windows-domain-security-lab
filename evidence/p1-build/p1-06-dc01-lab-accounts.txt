@@ -1,0 +1,7 @@
+﻿
+SamAccountName  Enabled MemberOf
+--------------  ------- --------
+svc-nessus        False {}      
+lab.lockouttest    True {}      
+
+

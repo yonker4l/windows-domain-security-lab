@@ -1,0 +1,14 @@
+# Nmap 7.991 scan initiated Sun Nov 29 22:48:27 2026 as: /usr/lib/nmap/nmap --privileged -p445 --script smb2-security-mode -oN /media/sf_evidence/p3-08-kali-smb2-signing-ws01.txt 10.10.10.101
+Nmap scan report for WS01.evilcorp.internal (10.10.10.101)
+Host is up (0.0050s latency).
+
+PORT    STATE SERVICE
+445/tcp open  microsoft-ds
+MAC Address: 08:00:27:6C:9F:74 (Oracle VirtualBox virtual NIC)
+
+Host script results:
+| smb2-security-mode: 
+|   3.1.1: 
+|_    Message signing enabled but not required
+
+# Nmap done at Sun Nov 29 22:48:28 2026 -- 1 IP address (1 host up) scanned in 0.56 seconds

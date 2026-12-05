@@ -1,0 +1,9 @@
+﻿Phase:          p4
+Source host:    WS01 (run as ECORP\mkhan)
+Target:         lab.lockouttest
+Attempts:       8, 2 s apart, method PrincipalContext.ValidateCredentials (Negotiate)
+Window start:   2026-12-01 14:17:30 -08:00
+Window end:     2026-12-01 14:17:47 -08:00
+Before:         LockedOut=False BadPwdCount=0
+After:          LockedOut=False BadPwdCount=8
+Splunk search:  earliest="12-01-2026:14:16:30" latest="12-01-2026:14:19:47"

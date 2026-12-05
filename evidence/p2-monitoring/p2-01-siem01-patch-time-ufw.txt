@@ -1,0 +1,17 @@
+Captured: 2026-11-27 18:19 (pasted from SIEM01 over SSH, user siemadmin)
+$ sudo apt update && sudo apt full-upgrade -y
+35 upgraded, 0 newly installed, 0 to remove and 0 not upgraded. (Ubuntu 24.04.5, kernel 6.8.0-151-generic)
+$ timedatectl timesync-status | grep -E "Server|Offset"
+       Server: 10.10.10.10 (10.10.10.10)
+       Offset: +19.963ms
+$ sudo ufw status numbered
+Status: active
+     To                         Action      From
+     --                         ------      ----
+[ 1] 22/tcp                     ALLOW IN    10.10.10.0/24
+[ 2] 8000/tcp                   ALLOW IN    10.10.10.0/24
+[ 3] 9997/tcp                   ALLOW IN    10.10.10.0/24
+$ apt list --upgradable
+Listing... Done
+$ date
+Fri Nov 27 06:19:23 PM MST 2026

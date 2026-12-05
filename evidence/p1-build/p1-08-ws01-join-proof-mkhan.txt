@@ -1,0 +1,25 @@
+﻿Captured: 2026-11-27T16:12:50
+--- whoami
+ecorp\mkhan
+--- nltest /dsgetdc:evilcorp.internal
+           DC: \\DC01.evilcorp.internal
+      Address: \\10.10.10.10
+     Dom Guid: aa9634dd-32bd-438c-83da-d803210b6b9e
+     Dom Name: evilcorp.internal
+  Forest Name: evilcorp.internal
+ Dc Site Name: Default-First-Site-Name
+Our Site Name: Default-First-Site-Name
+        Flags: PDC GC DS LDAP KDC TIMESERV GTIMESERV WRITABLE DNS_DC DNS_DOMAIN DNS_FOREST CLOSE_SITE FULL_SECRET WS DS_8 DS_9 DS_10 KEYLIST
+The command completed successfully
+--- w32tm /query /source
+The following error occurred: Access is denied. (0x80070005)
+--- Test-ComputerSecureChannel
+True
+--- gpresult /r /scope:computer (needs elevation)
+gpresult : ERROR: Access Denied.
+At \\VBOXSVR\WS01\run-1.18.ps1:14 char:1
++ gpresult /r /scope:computer 2>&1 | Out-File $f -Encoding utf8 -Append
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ERROR: Access Denied.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

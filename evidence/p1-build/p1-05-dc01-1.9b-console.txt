@@ -1,0 +1,44 @@
+The command completed successfully.
+Sending resync command to local computer
+The command completed successfully.
+Captured: 2026-11-24 21:34:13
+pool.ntp.org,0x8 
+#Peers: 2
+
+Peer: pool.ntp.org,0x8
+State: Active
+Time Remaining: 58.7910997s
+Mode: 3 (Client)
+Stratum: 2 (secondary reference - syncd by (S)NTP)
+PeerPoll Interval: 6 (64s)
+HostPoll Interval: 6 (64s)
+
+Peer: time.windows.com,0x8
+State: Active
+Time Remaining: 58.8199417s
+Mode: 3 (Client)
+Stratum: 4 (secondary reference - syncd by (S)NTP)
+PeerPoll Interval: 6 (64s)
+HostPoll Interval: 6 (64s)
+Leap Indicator: 0(no warning)
+Stratum: 3 (secondary reference - syncd by (S)NTP)
+Precision: -23 (119.209ns per tick)
+Root Delay: 0.0681967s
+Root Dispersion: 7.7907948s
+ReferenceId: 0x8E04C0FD (source IP:  142.4.192.253)
+Last Successful Sync Time: 11/24/2026 9:34:08 PM
+Source: pool.ntp.org,0x8 
+Poll Interval: 6 (64s)
+
+--- dcdiag rerun ---
+         An error event occurred.  EventID: 0xC0001B83
+
+            Time Generated: 11/24/2026   21:20:19
+
+            Event String:
+
+            The Delivery Optimization service did not shut down properly after receiving a preshutdown control.
+
+         ......................... DC01 failed test SystemLog
+
+--- done ---

@@ -1,0 +1,47 @@
+﻿
+Name                           Type   TTL   Section    NameHost                                                                            
+----                           ----   ---   -------    --------                                                                            
+www.microsoft.com              CNAME  878   Answer     www.microsoft.com-c-3.edgekey.net                                                   
+www.microsoft.com-c-3.edgekey. CNAME  878   Answer     e13678.dscb.akamaiedge.net                                                          
+net                                                                                                                                        
+
+Name       : e13678.dscb.akamaiedge.net
+QueryType  : AAAA
+TTL        : 19
+Section    : Answer
+IP6Address : 2600:1407:e800:299::356e
+
+
+Name       : e13678.dscb.akamaiedge.net
+QueryType  : AAAA
+TTL        : 19
+Section    : Answer
+IP6Address : 2600:1407:e800:287::356e
+
+
+Name       : e13678.dscb.akamaiedge.net
+QueryType  : A
+TTL        : 16
+Section    : Answer
+IP4Address : 23.45.137.206
+
+
+
+
+Name                           Type   TTL   Section    NameHost                                                                            
+----                           ----   ---   -------    --------                                                                            
+10.10.10.10.in-addr.arpa.      PTR    1200  Question   DC01.evilcorp.internal                                                              
+
+
+
+Name                                           Type   TTL   Section    IPAddress                                
+----                                           ----   ---   -------    ---------                                
+siem01.evilcorp.internal                       A      3600  Answer     10.10.10.20                              
+
+
+
+Name                                           Type   TTL   Section    IPAddress                                
+----                                           ----   ---   -------    ---------                                
+kali01.evilcorp.internal                       A      3600  Answer     10.10.10.50                              
+
+

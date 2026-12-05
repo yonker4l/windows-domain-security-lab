@@ -1,0 +1,7 @@
+﻿Schema master               DC01.evilcorp.internal
+Domain naming master        DC01.evilcorp.internal
+PDC                         DC01.evilcorp.internal
+RID pool manager            DC01.evilcorp.internal
+Infrastructure master       DC01.evilcorp.internal
+The command completed successfully.
+

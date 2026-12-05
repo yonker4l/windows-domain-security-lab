@@ -1,0 +1,11 @@
+﻿
+ZoneName                 ZoneType IsReverseLookupZone ReplicationScope
+--------                 -------- ------------------- ----------------
+_msdcs.evilcorp.internal Primary                False Forest          
+0.in-addr.arpa           Primary                 True None            
+10.10.10.in-addr.arpa    Primary                 True Domain          
+127.in-addr.arpa         Primary                 True None            
+255.in-addr.arpa         Primary                 True None            
+evilcorp.internal        Primary                False Domain          
+
+

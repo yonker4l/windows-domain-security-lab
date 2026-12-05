@@ -1,0 +1,20 @@
+﻿
+
+ComputerName        : WS01
+Account             : WS01
+PasswordUpdateTime  : 2026-12-01 10:18:07 PM
+ExpirationTimestamp : 2026-12-31 10:18:07 PM
+Source              : EncryptedPassword
+
+
+
+
+TimeCreated               Id Message                                                                                      
+-----------               -- -------                                                                                      
+2026-12-01 10:22:34 PM 10004 LAPS policy processing succeeded....                                                         
+2026-12-01 10:22:34 PM 10016 The managed account password does not need to be updated at this time....                    
+2026-12-01 10:22:34 PM 10055 LAPS is using the following domain controller:...                                            
+2026-12-01 10:22:34 PM 10053 LAPS is processing the current policy in response to an Administrator request....            
+2026-12-01 10:22:34 PM 10009 LAPS is configured to backup passwords to Active Directory....                               
+
+

@@ -1,0 +1,38 @@
+
+Free Edition of PingCastle - Not for commercial use
+Starting the task: Perform analysis for dc01.evilcorp.internal
+[2:04:41 PM] Getting domain information (dc01.evilcorp.internal)
+[2:04:42 PM] Gathering general data
+[2:04:42 PM] This domain contains approximatively 232 objects
+[2:04:43 PM] Gathering user data
+[2:04:43 PM] Gathering computer data
+[2:04:43 PM] Gathering trust data
+[2:04:43 PM] Gathering gpo data
+[2:04:44 PM] Gathering privileged group and permissions data
+[2:04:44 PM] - Initialize
+[2:04:44 PM] - Searching for critical and infrastructure objects
+[2:04:44 PM] - Collecting objects - Iteration 1
+[2:04:44 PM] - Collecting objects - Iteration 2
+[2:04:44 PM] - Collecting objects - Iteration 3
+[2:04:44 PM] - Collecting objects - Iteration 4
+[2:04:45 PM] - Collecting objects - Iteration 5
+[2:04:45 PM] - Completing object collection
+[2:04:45 PM] - Export completed
+[2:04:45 PM] Gathering delegation data
+[2:04:45 PM] Gathering pki data
+[2:04:45 PM] Gathering sccm data
+[2:04:45 PM] Gathering exchange data
+[2:04:45 PM] Gathering anomaly data
+[2:04:46 PM] Gathering dns data
+[2:04:46 PM] Gathering WSUS data
+[2:04:46 PM] Gathering MSOL data
+[2:04:46 PM] Gathering domain controller data (including null session) (including RPC tests)
+[2:04:46 PM] Gathering network data
+[2:04:46 PM] Computing risks
+[2:04:46 PM] Export completed
+[2:04:46 PM] Generating xml file for consolidation report
+[2:04:46 PM] Export level is Normal
+[2:04:46 PM] Personal data will NOT be included in the .xml file (add --level Full to add it. Ex: PingCastle.exe --interactive --level Full)
+[2:04:47 PM] Generating html report
+[2:04:47 PM] Done
+Task Perform analysis for dc01.evilcorp.internal completed

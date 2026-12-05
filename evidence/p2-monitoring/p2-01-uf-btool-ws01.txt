@@ -1,0 +1,68 @@
+﻿Captured: 2026-11-27T18:07:15
+--- btool outputs tcpout
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_inputs\local\outputs.conf               [tcpout]
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        ackTimeoutOnShutdown = 30
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        autoCertRotation = false
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        autoLBFrequency = 30
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        autoLBVolume = 0
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        blockOnCloning = true
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        blockWarnThreshold = 100
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        certRotationThresholdPct = 15
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        cipherSuite = ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-SHA384:ECDHE-RSA-AES256-SHA384:ECDHE-ECDSA-AES128-SHA256:ECDHE-RSA-AES128-SHA256:AES256-GCM-SHA384:AES128-GCM-SHA256:AES128-SHA256:ECDH-ECDSA-AES256-GCM-SHA384:ECDH-ECDSA-AES128-GCM-SHA256:ECDH-ECDSA-AES256-SHA384:ECDH-ECDSA-AES128-SHA256
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        compressed = false
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        connectionTTL = 0
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        connectionTimeout = 20
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_inputs\local\outputs.conf               defaultGroup = ecorp_indexer
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        disabled = false
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        dropClonedEventsOnQueueFull = 5
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        dropEventsOnQueueFull = -1
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        ecdhCurves = prime256v1, secp384r1, secp521r1
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        enableOldS2SProtocol = false
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        forceTimebasedAutoLB = false
+C:\Program Files\SplunkUniversalForwarder\etc\apps\SplunkUniversalForwarder\default\outputs.conf forwardedindex.0.whitelist = .*
+C:\Program Files\SplunkUniversalForwarder\etc\apps\SplunkUniversalForwarder\default\outputs.conf forwardedindex.1.blacklist = _.*
+C:\Program Files\SplunkUniversalForwarder\etc\apps\SplunkUniversalForwarder\default\outputs.conf forwardedindex.2.whitelist = (_audit|_introspection|_internal|_telemetry|_configtracker)
+C:\Program Files\SplunkUniversalForwarder\etc\apps\SplunkUniversalForwarder\default\outputs.conf forwardedindex.filter.disable = false
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        heartbeatFrequency = 30
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        indexAndForward = false
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        maxConnectionsPerIndexer = 2
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        maxFailuresPerInterval = 2
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        maxQueueSize = auto
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        readTimeout = 300
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        secsInFailureInterval = 1
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        sendCookedData = true
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        sslQuietShutdown = false
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        sslVersions = tls1.2, tls1.3
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        tcpSendBufSz = 0
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        useACK = false
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        useClientSSLCompression = true
+C:\Program Files\SplunkUniversalForwarder\etc\system\default\outputs.conf                        writeTimeout = 300
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_inputs\local\outputs.conf               [tcpout:ecorp_indexer]
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_inputs\local\outputs.conf               server = 10.10.10.20:9997
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_inputs\local\outputs.conf               useACK = false
+--- btool inputs WinEventLog (ecorp_ lines)
+
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_sysmon\local\inputs.conf [WinEventLog://Microsoft-Windows-Sysmon/Operational]
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_sysmon\local\inputs.conf checkpointInterval = 5
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_sysmon\local\inputs.conf current_only = 0
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_sysmon\local\inputs.conf disabled = 0
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_sysmon\local\inputs.conf index = sysmon
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_sysmon\local\inputs.conf renderXml = true
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_sysmon\local\inputs.conf start_from = oldest
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_inputs\local\inputs.conf [WinEventLog://Security]
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_inputs\local\inputs.conf checkpointInterval = 5
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_inputs\local\inputs.conf current_only = 0
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_inputs\local\inputs.conf disabled = 0
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_inputs\local\inputs.conf evt_resolve_ad_obj = 0
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_inputs\local\inputs.conf index = wineventlog
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_inputs\local\inputs.conf renderXml = true
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_inputs\local\inputs.conf start_from = oldest
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_inputs\local\inputs.conf [WinEventLog://System]
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_inputs\local\inputs.conf checkpointInterval = 5
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_inputs\local\inputs.conf current_only = 0
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_inputs\local\inputs.conf disabled = 0
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_inputs\local\inputs.conf index = wineventlog
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_inputs\local\inputs.conf renderXml = true
+C:\Program Files\SplunkUniversalForwarder\etc\apps\ecorp_inputs\local\inputs.conf start_from = oldest
+
+

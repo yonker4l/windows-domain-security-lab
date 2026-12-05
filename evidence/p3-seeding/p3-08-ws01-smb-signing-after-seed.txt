@@ -1,0 +1,7 @@
+﻿Host: WS01
+
+RequireSecuritySignature EnableSecuritySignature
+------------------------ -----------------------
+                   False                   False
+
+

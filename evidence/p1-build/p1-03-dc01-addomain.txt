@@ -1,0 +1,11 @@
+﻿
+
+Name        : evilcorp
+NetBIOSName : ECORP
+DNSRoot     : evilcorp.internal
+DomainMode  : Windows2016Domain
+Forest      : evilcorp.internal
+PDCEmulator : DC01.evilcorp.internal
+
+
+

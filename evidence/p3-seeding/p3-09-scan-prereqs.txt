@@ -1,0 +1,31 @@
+﻿Host: WS01
+
+Name                  NetworkCategory
+----                  ---------------
+evilcorp.internal DomainAuthenticated
+
+
+Rules matched: 12
+
+RemoteAddress
+-------------
+10.10.10.50  
+10.10.10.50  
+10.10.10.50  
+10.10.10.50  
+10.10.10.50  
+10.10.10.50  
+10.10.10.50  
+10.10.10.50  
+10.10.10.50  
+
+
+
+Name               
+----               
+ECORP\Domain Admins
+ECORP\svc-nessus   
+WS01\Administrator 
+WS01\WS01          
+
+

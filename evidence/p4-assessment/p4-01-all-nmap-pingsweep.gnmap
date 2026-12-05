@@ -1,0 +1,6 @@
+# Nmap 7.991 scan initiated Mon Nov 30 00:40:20 2026 as: /usr/lib/nmap/nmap -sn -oA /-01-all-nmap-pingsweep 10.10.10.0/24
+Host: 10.10.10.1 ()	Status: Up
+Host: 10.10.10.20 ()	Status: Up
+Host: 10.10.10.101 ()	Status: Up
+Host: 10.10.10.50 ()	Status: Up
+# Nmap done at Mon Nov 30 00:40:31 2026 -- 256 IP addresses (4 hosts up) scanned in 11.00 seconds

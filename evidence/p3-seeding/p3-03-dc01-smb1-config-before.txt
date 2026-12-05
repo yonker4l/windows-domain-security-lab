@@ -1,0 +1,6 @@
+﻿
+EnableSMB1Protocol AuditSmb1Access
+------------------ ---------------
+             False           False
+
+

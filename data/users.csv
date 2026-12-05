@@ -1,0 +1,26 @@
+﻿FirstName,LastName,SamAccountName,Department,Title,Manager
+Daniel,Okafor,dokafor,Finance,Controller,
+Priya,Sharma,psharma,Finance,Financial Analyst,dokafor
+Mei,Wong,mwong,Finance,Senior Accountant,dokafor
+Lucas,Tremblay,ltremblay,Finance,Accounts Payable Clerk,dokafor
+Fatima,Haddad,fhaddad,Finance,Payroll Specialist,dokafor
+Owen,Gallagher,ogallagher,Finance,Tax Accountant,dokafor
+Sofia,Marquez,smarquez,Finance,Accounts Receivable Clerk,dokafor
+Rajiv,Menon,rmenon,HR,HR Manager,
+Ana,Costa,acosta,HR,HR Coordinator,rmenon
+Chloe,Bergeron,cbergeron,HR,Recruiter,rmenon
+Grace,Nakamura,gnakamura,HR,HR Generalist,rmenon
+Ethan,Brooks,ebrooks,HR,Benefits Administrator,rmenon
+Jason,Chen,jchen,IT,IT Support Lead,
+Marcus,Bell,mbell,IT,Service Desk Analyst,jchen
+Aisha,Rahman,arahman,IT,Systems Administrator,jchen
+Tomasz,Nowak,tnowak,IT,Network Technician,jchen
+Hannah,Schultz,hschultz,IT,Security Analyst,jchen
+Kevin,Duarte,kduarte,IT,Service Desk Analyst,jchen
+Emily,Fraser,efraser,Sales,Sales Manager,
+Mohammed,Khan,mkhan,Sales,Account Executive,efraser
+Noah,Patel,npatel,Sales,Sales Representative,efraser
+Isabelle,Roy,iroy,Sales,Sales Representative,efraser
+Liam,Connolly,lconnolly,Sales,Business Development Rep,efraser
+Zara,Ahmed,zahmed,Sales,Sales Coordinator,efraser
+Ben,Kowalski,bkowalski,Sales,Account Manager,efraser

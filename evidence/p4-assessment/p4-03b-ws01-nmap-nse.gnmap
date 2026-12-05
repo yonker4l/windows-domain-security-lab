@@ -1,0 +1,4 @@
+# Nmap 7.991 scan initiated Tue Dec  1 13:39:55 2026 as: /usr/lib/nmap/nmap -sS -p 139,389,445,3389 --script smb-protocols,smb2-security-mode,smb-os-discovery,ldap-rootdse,rdp-ntlm-info -oA /media/sf_evidence/p4/p4-03b-ws01-nmap-nse 10.10.10.101
+Host: 10.10.10.101 (WS01.evilcorp.internal)	Status: Up
+Host: 10.10.10.101 (WS01.evilcorp.internal)	Ports: 139/open/tcp//netbios-ssn///, 389/filtered/tcp//ldap///, 445/open/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///
+# Nmap done at Tue Dec  1 13:39:56 2026 -- 1 IP address (1 host up) scanned in 1.68 seconds

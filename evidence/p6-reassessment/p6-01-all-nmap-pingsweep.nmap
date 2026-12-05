@@ -1,0 +1,16 @@
+# Nmap 7.991 scan initiated Tue Dec  1 23:49:58 2026 as: /usr/lib/nmap/nmap -sn -oA /media/sf_evidence/p6/p6-01-all-nmap-pingsweep 10.10.10.0/24
+Nmap scan report for 10.10.10.1
+Host is up (0.0017s latency).
+MAC Address: 52:54:00:12:35:00 (QEMU virtual NIC)
+Nmap scan report for DC01.evilcorp.internal (10.10.10.10)
+Host is up (0.0026s latency).
+MAC Address: 08:00:27:04:C2:97 (Oracle VirtualBox virtual NIC)
+Nmap scan report for siem01.evilcorp.internal (10.10.10.20)
+Host is up (0.0030s latency).
+MAC Address: 08:00:27:E4:AA:B7 (Oracle VirtualBox virtual NIC)
+Nmap scan report for WS01.evilcorp.internal (10.10.10.101)
+Host is up (0.0025s latency).
+MAC Address: 08:00:27:6C:9F:74 (Oracle VirtualBox virtual NIC)
+Nmap scan report for kali01.evilcorp.internal (10.10.10.50)
+Host is up.
+# Nmap done at Tue Dec  1 23:50:00 2026 -- 256 IP addresses (5 hosts up) scanned in 1.95 seconds

@@ -1,0 +1,11 @@
+--2026-12-02 01:52:39--  http://10.10.10.10:5985/wsman
+Connecting to 10.10.10.10:5985... connected.
+HTTP request sent, awaiting response... 
+  HTTP/1.1 405 
+  Allow: POST
+  Server: Microsoft-HTTPAPI/2.0
+  Date: Wed, 02 Dec 2026 08:52:39 GMT
+  Connection: close
+  Content-Length: 0
+2026-12-02 01:52:40 ERROR 405: (no description).
+

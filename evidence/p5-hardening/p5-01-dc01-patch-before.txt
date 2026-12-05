@@ -1,0 +1,15 @@
+﻿
+OsName                                            OsVersion  OsBuildNumber
+------                                            ---------  -------------
+Microsoft Windows Server 2022 Standard Evaluation 10.0.20348 20348        
+
+
+UBR: 587
+
+Source        Description      HotFixID      InstalledBy          InstalledOn               
+------        -----------      --------      -----------          -----------               
+DC01          Update           KB5010523                          3/3/2022 12:00:00 AM      
+DC01          Security Update  KB5011497                          3/3/2022 12:00:00 AM      
+DC01          Update           KB5008882                          3/3/2022 12:00:00 AM      
+
+

@@ -1,0 +1,12 @@
+(UNKNOWN) [10.10.10.20] 8000 (?) open
+HTTP/1.1 303 See Other
+Date: Tue, 01 Dec 2026 20:44:30 GMT
+Content-Type: text/html; charset=UTF-8
+X-Content-Type-Options: nosniff
+Content-Length: 325
+Location: http://10.10.10.20/en-US/
+Vary: Accept-Language
+Connection: Close
+X-Frame-Options: SAMEORIGIN
+Server: Splunkd
+

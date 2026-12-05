@@ -1,0 +1,4 @@
+# Nmap 7.991 scan initiated Tue Dec  1 13:38:25 2026 as: /usr/lib/nmap/nmap -sn -oA /media/sf_evidence/p4/p4-01b-dc01-ws01-ping-recheck 10.10.10.10,101
+Host: 10.10.10.10 (DC01.evilcorp.internal)	Status: Up
+Host: 10.10.10.101 (WS01.evilcorp.internal)	Status: Up
+# Nmap done at Tue Dec  1 13:38:25 2026 -- 2 IP addresses (2 hosts up) scanned in 0.16 seconds

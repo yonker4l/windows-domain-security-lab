@@ -1,0 +1,8 @@
+Captured: 2026-11-27 ~19:08 (WS01, elevated PowerShell)
+PS> & "C:\Program Files\SplunkUniversalForwarder\bin\splunk.exe" list forward-server
+Splunk username: [REDACTED]
+Password:
+Active forwards:
+        10.10.10.20:9997
+Configured but inactive forwards:
+        None

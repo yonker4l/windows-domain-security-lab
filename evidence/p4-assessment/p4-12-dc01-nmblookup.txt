@@ -1,0 +1,12 @@
+Looking up status of 10.10.10.10
+	DC01            <00> -         B <ACTIVE> 
+	ECORP           <00> - <GROUP> B <ACTIVE> 
+	ECORP           <1c> - <GROUP> B <ACTIVE> 
+	DC01            <20> -         B <ACTIVE> 
+	ECORP           <1e> - <GROUP> B <ACTIVE> 
+	ECORP           <1b> -         B <ACTIVE> 
+	ECORP           <1d> -         B <ACTIVE> 
+	..__MSBROWSE__. <01> - <GROUP> B <ACTIVE> 
+
+	MAC Address = 08-00-27-04-C2-97
+

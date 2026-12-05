@@ -1,0 +1,15 @@
+﻿
+Name   ScopeName AccountName AccessControlType AccessRight
+----   --------- ----------- ----------------- -----------
+Public *         Everyone    Allow             Full       
+
+
+C:\Shares\Public Everyone:(OI)(CI)(F)
+                 NT AUTHORITY\SYSTEM:(I)(OI)(CI)(F)
+                 BUILTIN\Administrators:(I)(OI)(CI)(F)
+                 BUILTIN\Users:(I)(OI)(CI)(RX)
+                 BUILTIN\Users:(I)(CI)(AD)
+                 BUILTIN\Users:(I)(CI)(WD)
+                 CREATOR OWNER:(I)(OI)(CI)(IO)(F)
+
+Successfully processed 1 files; Failed processing 0 files

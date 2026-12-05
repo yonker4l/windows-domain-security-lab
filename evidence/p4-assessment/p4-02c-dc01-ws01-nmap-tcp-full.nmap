@@ -1,0 +1,60 @@
+# Nmap 7.991 scan initiated Tue Dec  1 19:12:52 2026 as: /usr/lib/nmap/nmap -sS -sV -O -p- -T4 -oA /media/sf_evidence/p4/p4-02c-dc01-ws01-nmap-tcp-full 10.10.10.10,101
+Nmap scan report for DC01.evilcorp.internal (10.10.10.10)
+Host is up (0.0043s latency).
+Not shown: 65513 filtered tcp ports (no-response)
+PORT      STATE SERVICE      VERSION
+53/tcp    open  domain       Simple DNS Plus
+88/tcp    open  kerberos-sec Microsoft Windows Kerberos (server time: 2026-12-02 02:15:52Z)
+135/tcp   open  msrpc        Microsoft Windows RPC
+139/tcp   open  netbios-ssn  Microsoft Windows netbios-ssn
+389/tcp   open  ldap         Microsoft Windows Active Directory LDAP (Domain: evilcorp.internal, Site: Default-First-Site-Name)
+445/tcp   open  microsoft-ds Microsoft Windows Server 2008 R2 - 2012 microsoft-ds (workgroup: ECORP)
+464/tcp   open  kpasswd5?
+593/tcp   open  ncacn_http   Microsoft Windows RPC over HTTP 1.0
+636/tcp   open  tcpwrapped
+3268/tcp  open  ldap         Microsoft Windows Active Directory LDAP (Domain: evilcorp.internal, Site: Default-First-Site-Name)
+3269/tcp  open  tcpwrapped
+5985/tcp  open  http         Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+9389/tcp  open  mc-nmf       .NET Message Framing
+49664/tcp open  msrpc        Microsoft Windows RPC
+49668/tcp open  msrpc        Microsoft Windows RPC
+58340/tcp open  msrpc        Microsoft Windows RPC
+63389/tcp open  ncacn_http   Microsoft Windows RPC over HTTP 1.0
+63390/tcp open  msrpc        Microsoft Windows RPC
+63396/tcp open  msrpc        Microsoft Windows RPC
+63397/tcp open  msrpc        Microsoft Windows RPC
+63404/tcp open  msrpc        Microsoft Windows RPC
+63416/tcp open  msrpc        Microsoft Windows RPC
+MAC Address: 08:00:27:04:C2:97 (Oracle VirtualBox virtual NIC)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running (JUST GUESSING): Microsoft Windows 2022|11|2016 (97%)
+OS CPE: cpe:/o:microsoft:windows_server_2022 cpe:/o:microsoft:windows_11 cpe:/o:microsoft:windows_server_2016
+Aggressive OS guesses: Microsoft Windows Server 2022 (97%), Microsoft Windows 11 24H2 (90%), Microsoft Windows 11 21H2 (90%), Microsoft Windows Server 2016 (89%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 1 hop
+Service Info: Host: DC01; OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Nmap scan report for WS01.evilcorp.internal (10.10.10.101)
+Host is up (0.0042s latency).
+Not shown: 65528 filtered tcp ports (no-response)
+PORT      STATE SERVICE       VERSION
+135/tcp   open  msrpc         Microsoft Windows RPC
+139/tcp   open  netbios-ssn   Microsoft Windows netbios-ssn
+445/tcp   open  microsoft-ds?
+5040/tcp  open  unknown
+7680/tcp  open  pando-pub?
+49671/tcp open  msrpc         Microsoft Windows RPC
+59335/tcp open  msrpc         Microsoft Windows RPC
+MAC Address: 08:00:27:6C:9F:74 (Oracle VirtualBox virtual NIC)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running (JUST GUESSING): Microsoft Windows 11|10|2022|2008 (95%)
+OS CPE: cpe:/o:microsoft:windows_11 cpe:/o:microsoft:windows_10 cpe:/o:microsoft:windows_server_2022 cpe:/o:microsoft:windows_server_2008::sp1
+Aggressive OS guesses: Microsoft Windows 11 24H2 (95%), Microsoft Windows 11 21H2 (94%), Microsoft Windows 10 1703 or Windows 11 21H2 - 23H2 (90%), Microsoft Windows Server 2022 (89%), Microsoft Windows 10 (88%), Microsoft Windows 10 1607 (88%), Microsoft Windows Server 2008 SP1 (86%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 1 hop
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Tue Dec  1 19:16:48 2026 -- 2 IP addresses (2 hosts up) scanned in 236.23 seconds

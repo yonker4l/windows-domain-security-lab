@@ -1,0 +1,6 @@
+DC01 (PowerShell, Administrator), 2026-11-27 ~19:40:
+& "C:\Program Files\SplunkUniversalForwarder\bin\splunk.exe" list forward-server
+Active forwards:
+        10.10.10.20:9997
+Configured but inactive forwards:
+        None

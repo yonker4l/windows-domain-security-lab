@@ -1,0 +1,22 @@
+Captured: 2026-11-27 ~18:37 (pasted from SIEM01 over SSH)
+Package: splunk-10.6.2.5-b07ce3b48d58-linux-amd64.deb (1,576,533,764 bytes), downloaded from download.splunk.com
+$ echo "<vendor sha512>  splunk-10.6.2.5-...deb" | sha512sum -c -
+splunk-10.6.2.5-b07ce3b48d58-linux-amd64.deb: OK
+$ sudo dpkg -i ... -> Setting up splunk (10.6.2.5) ... complete
+splunk user: uid=1001(splunk) gid=1001(splunk)
+First start: admin account created interactively (first password confirmation mismatched, re-entered)
+Checks: http 8000 open, mgmt 8089 open, kvstore 8191 open
+Validating installed files against hashes from manifest: All installed files intact.
+Splunk web interface: http://siem01:8000
+Note: find: /opt/splunk/lib/python3.7/site-packages: No such file or directory (printed by dpkg postinst, harmless)
+
+Captured: 2026-11-27 ~18:39 prove-it
+$ sudo systemctl is-active Splunkd
+active
+$ sudo ss -tlnp | grep -E ':8000|:8089'
+LISTEN 0 128 0.0.0.0:8089 users:(("splunkd",pid=64360,fd=4))
+LISTEN 0 128 0.0.0.0:8000 users:(("splunkd",pid=64360,fd=113))
+$ /opt/splunk/bin/splunk version   (run as siemadmin)
+Please run 'splunk ftr' as boot-start user
+$ sudo -u splunk /opt/splunk/bin/splunk version
+Splunk 10.6.2.5 (build b07ce3b48d58)

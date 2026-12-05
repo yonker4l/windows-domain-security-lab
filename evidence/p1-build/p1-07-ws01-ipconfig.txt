@@ -1,0 +1,14 @@
+Captured: 2026-11-27 ~16:10 Pacific (pasted from WS01 console)
+Host Name . . . . . . . . . . . . : WS01
+Description . . . . . . . . . . . : Intel(R) PRO/1000 MT Desktop Adapter
+Physical Address. . . . . . . . . : 08-00-27-6C-9F-74
+DHCP Enabled. . . . . . . . . . . : Yes
+Connection-specific DNS Suffix  . : evilcorp.internal
+IPv4 Address. . . . . . . . . . . : 10.10.10.101(Preferred)
+Subnet Mask . . . . . . . . . . . : 255.255.255.0
+Lease Obtained. . . . . . . . . . : November 27, 2026 3:05:56 PM
+Lease Expires . . . . . . . . . . : December 5, 2026 3:05:52 PM
+Default Gateway . . . . . . . . . : 10.10.10.1
+DHCP Server . . . . . . . . . . . : 10.10.10.10
+DNS Servers . . . . . . . . . . . : 10.10.10.10
+NetBIOS over Tcpip. . . . . . . . : Enabled

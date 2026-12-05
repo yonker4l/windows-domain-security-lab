@@ -1,0 +1,11 @@
+    
+Ethernet:
+Node IpAddress: [10.10.10.101] Scope Id: []
+
+                NetBIOS Local Name Table
+
+       Name               Type         Status
+    ---------------------------------------------
+    WS01           <20>  UNIQUE      Registered 
+    WS01           <00>  UNIQUE      Registered 
+    ECORP          <00>  GROUP       Registered 

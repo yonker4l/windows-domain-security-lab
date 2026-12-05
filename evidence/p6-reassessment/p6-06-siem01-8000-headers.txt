@@ -1,0 +1,72 @@
+--2026-12-02 01:52:39--  http://10.10.10.20:8000/
+Connecting to 10.10.10.20:8000... connected.
+HTTP request sent, awaiting response... 
+  HTTP/1.1 303 See Other
+  Date: Wed, 02 Dec 2026 08:52:39 GMT
+  Content-Type: text/html; charset=UTF-8
+  X-Content-Type-Options: nosniff
+  Content-Length: 335
+  Location: http://10.10.10.20:8000/en-US/
+  Vary: Accept-Language
+  Connection: Keep-Alive
+  X-Frame-Options: SAMEORIGIN
+  Server: Splunkd
+Location: http://10.10.10.20:8000/en-US/ [following]
+--2026-12-02 01:52:39--  http://10.10.10.20:8000/en-US/
+Reusing existing connection to 10.10.10.20:8000.
+HTTP request sent, awaiting response... 
+  HTTP/1.1 303 See Other
+  Date: Wed, 02 Dec 2026 08:52:39 GMT
+  Content-Type: text/html;charset=utf-8
+  X-Content-Type-Options: nosniff
+  Content-Length: 176
+  Vary: Accept-Encoding, Cookie
+  Connection: Keep-Alive
+  X-Frame-Options: SAMEORIGIN
+  Location: http://10.10.10.20:8000/en-US/account/login?return_to=%2Fen-US%2F
+  Set-Cookie: session_id_8000=e956972d10a1120ef0b517e603cc56f818ba4697; expires=Wed, 02 Dec 2026 09:52:39 GMT; HttpOnly; Max-Age=3600; Path=/
+  Server: Splunkd
+Location: http://10.10.10.20:8000/en-US/account/login?return_to=%2Fen-US%2F [following]
+--2026-12-02 01:52:39--  http://10.10.10.20:8000/en-US/account/login?return_to=%2Fen-US%2F
+Reusing existing connection to 10.10.10.20:8000.
+HTTP request sent, awaiting response... 
+  HTTP/1.1 200 OK
+  Date: Wed, 02 Dec 2026 08:52:39 GMT
+  Expires: Thu, 26 Oct 1978 00:00:00 GMT
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Content-Type: text/html; charset=UTF-8
+  X-Content-Type-Options: nosniff
+  Content-Length: 13516
+  Vary: Cookie
+  Connection: Keep-Alive
+  Set-Cookie: splunkweb_mfa_return_to_8000=L2VuLVVTLw==; Path=/; HttpOnly; Max-Age=3600; Expires=Wed, 02 Dec 2026 09:52:39 GMT; SameSite=Lax
+  Set-Cookie: cval=833457247; Path=/en-US/account/; SameSite=Lax
+  X-UA-Compatible: IE=edge
+  Set-Cookie: splunkweb_uid=EDCAC73D-7377-454A-8623-DA83C2C83EAC; Path=/en-US/account; Max-Age=157680000; Expires=Mon, 01 Dec 2031 08:52:39 GMT; SameSite=Lax
+  X-Frame-Options: SAMEORIGIN
+  Server: Splunkd
+Length: 13516 (13K) [text/html]
+Saving to: ‘/media/sf_evidence/p6/p6-06-siem01-8000-index.html’
+
+     0K .......... ...                                        100% 24.6T=0s
+
+2026-12-02 01:52:39 (24.6 TB/s) - ‘/media/sf_evidence/p6/p6-06-siem01-8000-index.html’ saved [13516/13516]
+
+--2026-12-02 01:52:39--  http://10.10.10.20:8000/robots.txt
+Connecting to 10.10.10.20:8000... connected.
+HTTP request sent, awaiting response... 
+  HTTP/1.1 200 OK
+  Date: Wed, 02 Dec 2026 08:52:39 GMT
+  Content-Type: text/plain; charset=UTF-8
+  X-Content-Type-Options: nosniff
+  Content-Length: 26
+  Connection: Keep-Alive
+  X-Frame-Options: SAMEORIGIN
+  Server: Splunkd
+Length: 26 [text/plain]
+Saving to: ‘/media/sf_evidence/p6/p6-06-siem01-8000-robots.txt’
+
+     0K                                                       100% 48.4G=0s
+
+2026-12-02 01:52:39 (48.4 GB/s) - ‘/media/sf_evidence/p6/p6-06-siem01-8000-robots.txt’ saved [26/26]
+

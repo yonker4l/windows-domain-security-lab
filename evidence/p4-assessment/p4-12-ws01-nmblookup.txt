@@ -1,0 +1,7 @@
+Looking up status of 10.10.10.101
+	WS01            <20> -         B <ACTIVE> 
+	WS01            <00> -         B <ACTIVE> 
+	ECORP           <00> - <GROUP> B <ACTIVE> 
+
+	MAC Address = 08-00-27-6C-9F-74
+

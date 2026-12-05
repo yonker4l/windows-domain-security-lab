@@ -1,0 +1,28 @@
+﻿Domain Admins:
+
+SamAccountName
+--------------
+Administrator 
+adm-jchen     
+
+
+Protected Users:
+
+SamAccountName
+--------------
+adm-jchen     
+
+
+
+AccountNotDelegated
+-------------------
+               True
+
+
+adm-jchen state:
+
+Enabled PasswordLastSet      
+------- ---------------      
+   True 12/1/2026 10:00:10 PM
+
+

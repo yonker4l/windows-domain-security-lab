@@ -1,0 +1,27 @@
+﻿
+IPAddress            DnsName                                                                         
+---------            -------                                                                         
+10.10.10.10          dc01.evilcorp.internal                                                          
+
+
+
+
+ScopeId       : 10.10.10.0
+Name          : LabNet
+StartRange    : 10.10.10.100
+EndRange      : 10.10.10.150
+SubnetMask    : 255.255.255.0
+State         : Active
+LeaseDuration : 8.00:00:00
+
+
+
+
+OptionId Name            Value              
+-------- ----            -----              
+      15 DNS Domain Name {evilcorp.internal}
+       3 Router          {10.10.10.1}       
+       6 DNS Servers     {10.10.10.10}      
+      51 Lease           {691200}           
+
+

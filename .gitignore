@@ -1,0 +1,41 @@
+# Credentials and secrets - never committed
+lab-credentials.md
+*credentials*
+*.kdbx
+*.pfx
+*.key
+*.pem
+.env
+
+# Installers, images, VM files
+*.iso
+*.7z
+*.ova
+*.vdi
+*.vbox
+*.vbox-prev
+*.nvram
+*.sav
+*.msi
+*.deb
+*.exe
+
+# Licensed / third-party content
+*CIS_*.pdf
+*Benchmark*.pdf
+configs/sysmon/*.xml
+
+# Raw (unredacted) evidence and scanner exports
+evidence-raw/
+**/raw/
+*.nessus
+*.db
+
+# Script run artefacts
+*.log
+*transcript*.txt
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.vscode/

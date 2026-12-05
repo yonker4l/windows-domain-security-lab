@@ -1,0 +1,14 @@
+﻿
+Name    ScopeName AccountName              AccessControlType AccessRight
+----    --------- -----------              ----------------- -----------
+Finance *         ECORP\Domain Admins      Allow             Full       
+Finance *         ECORP\DL-FinanceShare-RW Allow             Change     
+Finance *         ECORP\DL-FinanceShare-R  Allow             Read       
+
+
+C:\Shares\Finance ECORP\DL-FinanceShare-R:(OI)(CI)(RX)
+                  ECORP\DL-FinanceShare-RW:(OI)(CI)(M)
+                  ECORP\Domain Admins:(OI)(CI)(F)
+                  NT AUTHORITY\SYSTEM:(OI)(CI)(F)
+
+Successfully processed 1 files; Failed processing 0 files

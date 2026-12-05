@@ -1,0 +1,14 @@
+== 2.11 proof 2026-11-27 20:36:18 MST ==
+-- ip
+-- dns
+-- tools
+Nmap version 7.99 ( https://nmap.org )
+/media/sf_evidence/run-2.11-kali.sh: line 32: enum4linux-ng: command not found
+/usr/bin/enum4linux
+-- share
+OK
+-- time
+                Time zone: America/Vancouver (MST, -0700)
+System clock synchronized: yes
+-- hostname
+kali01

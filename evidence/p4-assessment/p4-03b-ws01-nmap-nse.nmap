@@ -1,0 +1,24 @@
+# Nmap 7.991 scan initiated Tue Dec  1 13:39:55 2026 as: /usr/lib/nmap/nmap -sS -p 139,389,445,3389 --script smb-protocols,smb2-security-mode,smb-os-discovery,ldap-rootdse,rdp-ntlm-info -oA /media/sf_evidence/p4/p4-03b-ws01-nmap-nse 10.10.10.101
+Nmap scan report for WS01.evilcorp.internal (10.10.10.101)
+Host is up (0.0037s latency).
+
+PORT     STATE    SERVICE
+139/tcp  open     netbios-ssn
+389/tcp  filtered ldap
+445/tcp  open     microsoft-ds
+3389/tcp filtered ms-wbt-server
+MAC Address: 08:00:27:6C:9F:74 (Oracle VirtualBox virtual NIC)
+
+Host script results:
+| smb-protocols: 
+|   dialects: 
+|     2.0.2
+|     2.1
+|     3.0
+|     3.0.2
+|_    3.1.1
+| smb2-security-mode: 
+|   3.1.1: 
+|_    Message signing enabled but not required
+
+# Nmap done at Tue Dec  1 13:39:56 2026 -- 1 IP address (1 host up) scanned in 1.68 seconds

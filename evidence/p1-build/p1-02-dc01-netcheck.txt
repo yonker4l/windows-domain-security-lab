@@ -1,0 +1,13 @@
+﻿Captured: 2026-11-20 18:52:21
+DC01
+10.10.10.10
+Gateway: 10.10.10.1
+DNS: 1.1.1.1
+Pacific Standard Time
+
+
+WindowsProductName : Windows Server 2022 Standard Evaluation
+OsVersion          : 10.0.20348
+
+
+

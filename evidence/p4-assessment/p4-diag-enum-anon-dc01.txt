@@ -1,0 +1,45 @@
+﻿Window 2026-12-01 12:41-12:46 (DC01 clock). Total events: 95
+
+Counts by event ID:
+  4624   26
+  4634   24
+  4672   19
+  5379   17
+  5140   8
+  4769   1
+
+Logon / share / NTLM events with account and source address:
+  12:45:51 5140 user= ip=10.10.10.50 type= share=\\*\IPC$
+  12:45:51 4624 user=ANONYMOUS LOGON ip=10.10.10.50 type=3 share=
+  12:45:51 5140 user= ip=10.10.10.50 type= share=\\*\IPC$
+  12:45:51 4624 user=ANONYMOUS LOGON ip=10.10.10.50 type=3 share=
+  12:45:51 5140 user= ip=10.10.10.50 type= share=\\*\IPC$
+  12:45:51 4624 user=ANONYMOUS LOGON ip=10.10.10.50 type=3 share=
+  12:45:51 5140 user= ip=10.10.10.50 type= share=\\*\IPC$
+  12:45:51 4624 user=ANONYMOUS LOGON ip=10.10.10.50 type=3 share=
+  12:45:51 5140 user= ip=10.10.10.50 type= share=\\*\IPC$
+  12:45:51 4624 user=ANONYMOUS LOGON ip=10.10.10.50 type=3 share=
+  12:45:51 5140 user= ip=10.10.10.50 type= share=\\*\IPC$
+  12:45:51 4624 user=ANONYMOUS LOGON ip=10.10.10.50 type=3 share=
+  12:45:51 5140 user= ip=10.10.10.50 type= share=\\*\IPC$
+  12:45:51 4624 user=ANONYMOUS LOGON ip=10.10.10.50 type=3 share=
+  12:45:26 4624 user=DC01$ ip=::1 type=3 share=
+  12:44:29 4624 user=SYSTEM ip=- type=5 share=
+  12:44:29 4624 user=DC01$ ip=fe80::30bf:7bd6:6665:294b type=3 share=
+  12:44:26 4624 user=DC01$ ip=::1 type=3 share=
+  12:44:17 4624 user=Administrator ip=10.10.10.101 type=3 share=
+  12:44:17 4624 user=Administrator ip=10.10.10.101 type=3 share=
+  12:44:08 4624 user=SYSTEM ip=- type=5 share=
+  12:43:59 4624 user=SYSTEM ip=- type=5 share=
+  12:43:57 4624 user=SYSTEM ip=- type=5 share=
+  12:43:26 4624 user=DC01$ ip=::1 type=3 share=
+  12:42:49 4624 user=DC01$ ip=::1 type=3 share=
+  12:42:49 5140 user= ip=fe80::30bf:7bd6:6665:294b type= share=\\*\SYSVOL
+  12:42:49 4624 user=DC01$ ip=fe80::30bf:7bd6:6665:294b type=3 share=
+  12:42:49 4624 user=DC01$ ip=10.10.10.10 type=3 share=
+  12:42:49 4624 user=DC01$ ip=::1 type=3 share=
+  12:42:49 4624 user=DC01$ ip=fe80::30bf:7bd6:6665:294b type=3 share=
+  12:42:27 4624 user=DC01$ ip=fe80::30bf:7bd6:6665:294b type=3 share=
+  12:42:27 4624 user=DC01$ ip=fe80::30bf:7bd6:6665:294b type=3 share=
+  12:42:26 4624 user=DC01$ ip=::1 type=3 share=
+  12:41:26 4624 user=DC01$ ip=::1 type=3 share=

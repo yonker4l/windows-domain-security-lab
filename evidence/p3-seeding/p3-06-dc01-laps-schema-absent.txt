@@ -1,0 +1,2 @@
+﻿Host: DC01
+msLAPS-Password: not in schema (LAPS not set up)

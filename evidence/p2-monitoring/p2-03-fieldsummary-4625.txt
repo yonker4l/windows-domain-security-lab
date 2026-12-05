@@ -1,0 +1,18 @@
+Splunk search (SIEM01, Last 24 hours, 2026-11-27 19:31 local), 12 events EventCode=4625:
+index=wineventlog EventCode=4625 | fieldsummary | search field IN (TargetUserName, Account_Name, user, src, src_ip, IpAddress, LogonType, Logon_Type, Status, SubStatus, Failure_Reason) | table field count
+
+field            count
+Account_Name     0
+IpAddress        12
+LogonType        12
+Logon_Type       12
+Status           12
+SubStatus        12
+TargetUserName   12
+User             0
+src              12
+status           12
+user             12
+
+Fields used by saved searches S01/S05 (TargetUserName, IpAddress, LogonType, Status, SubStatus) all present on 12/12 events.
+Not present: Failure_Reason, src_ip (src_ip is an output name created by the searches).

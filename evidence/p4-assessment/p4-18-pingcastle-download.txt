@@ -1,0 +1,19 @@
+PingCastle Community Edition download record (Phase 4, step 4.9)
+Date downloaded: 2026-12-01 (file time 14:32 MST, host PC), from pingcastle.com/download (redirects to Netwrix)
+File: PingCastle_4.1.2.0.zip  (version 4.1.2.0; guide named 4.x)
+Size: 125703387 bytes
+SHA-256 (computed on host): 2bac3ef6fcb8f9eac2c578962b5b7be155c05c4a179e8cce49fd00d26b7e114c
+Published hash for the zip: none found
+Zip contents: appsettings.console.json, manifest.json, manifest.json.sig, PingCastle.exe, PingCastleAutoUpdater.exe
+manifest.json (inside the zip) lists per-file SHA-256:
+  PingCastle.exe             9a68ca2c4a8babe35647f8a0916302842e8ef8fbc9c87f19db30b3b444142ea2
+  PingCastleAutoUpdater.exe  6e6fbbbde31bec14593e1cf91ba8303b4f928255fbb6d5da36c10b06e6cf3c98
+  appsettings.console.json   f61946e3ae9e1623503285c67f7e65a8acfa34c3c9b5c2901fef8d257ebb0041
+Note: manifest.json is inside the same zip, so it proves the files match the manifest, not that the zip is genuine. Authenticity check = Authenticode signature on PingCastle.exe (run on WS01).
+appsettings.console.json read before use: default placeholders only (empty license, sample SMTP values, honeypot names); nothing set for this lab.
+PingCastleAutoUpdater.exe is NOT to be run (it would download an update and change the tested version).
+
+Verification on WS01 as mkhan (2026-12-01, user-pasted output):
+  Get-FileHash PingCastle.exe SHA256 = 9A68CA2C4A8BABE35647F8A0916302842E8EF8FBC9C87F19DB30B3B444142EA2 (matches manifest.json)
+  Get-AuthenticodeSignature: Status Valid; signer CN=Netwrix Corporation, O=Netwrix Corporation, L=Irvine, S=California, C=US; issuer DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1; valid 2026-10-19 to 2027-10-28; thumbprint 2B50F15103B002DFA3809C84A8394B3E023D7269
+  Installed to C:\Lab\tools\PingCastle (not pre-installed by the build; deviation logged in CHANGELOG)

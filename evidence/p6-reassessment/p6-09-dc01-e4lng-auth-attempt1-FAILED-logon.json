@@ -1,0 +1,104 @@
+{
+    "target": {
+        "host": "10.10.10.10"
+    },
+    "credentials": {
+        "auth_method": "password",
+        "user": "mkhan",
+        "password": "",
+        "domain": "",
+        "ticket_file": "",
+        "nthash": "",
+        "random_user": "sbrrbrfv"
+    },
+    "listeners": {
+        "LDAP": {
+            "port": 389,
+            "accessible": true
+        },
+        "LDAPS": {
+            "port": 636,
+            "accessible": true
+        },
+        "SMB": {
+            "port": 445,
+            "accessible": true
+        },
+        "SMB over NetBIOS": {
+            "port": 139,
+            "accessible": false
+        }
+    },
+    "is_parent_dc": true,
+    "is_child_dc": false,
+    "long_domain": "evilcorp.internal",
+    "domain": null,
+    "nmblookup": null,
+    "smb_dialects": {
+        "Supported dialects": {
+            "SMB 1.0": false,
+            "SMB 2.0.2": true,
+            "SMB 2.1": true,
+            "SMB 3.0": true,
+            "SMB 3.1.1": true
+        },
+        "Preferred dialect": "SMB 3.1.1",
+        "SMB1 only": false,
+        "SMB signing required": true
+    },
+    "smb_domain_info": {
+        "NetBIOS computer name": "DC01",
+        "NetBIOS domain name": "ECORP",
+        "DNS domain": "evilcorp.internal",
+        "FQDN": "DC01.evilcorp.internal",
+        "Derived membership": "domain member",
+        "Derived domain": "ECORP"
+    },
+    "sessions": {
+        "sessions_possible": true,
+        "null": true,
+        "password": false,
+        "Kerberos": false,
+        "NTLM": false,
+        "guest": false
+    },
+    "os_info": {
+        "OS": "Windows 10, Windows Server 2019, Windows Server 2016",
+        "OS version": "10.0",
+        "OS release": "",
+        "OS build": "20348",
+        "Native OS": "not supported",
+        "Native LAN manager": "not supported",
+        "Platform id": null,
+        "Server type": null,
+        "Server type string": null
+    },
+    "errors": {
+        "listeners": {
+            "enum_listeners": [
+                "Could not connect to SMB over NetBIOS on 139/tcp: timed out"
+            ]
+        },
+        "nmblookup": {
+            "enum_netbios": [
+                "Could not get NetBIOS names information via 'nmblookup': timed out"
+            ]
+        },
+        "domain": {
+            "enum_netbios": [
+                "Could not get NetBIOS names information via 'nmblookup': timed out"
+            ]
+        },
+        "sessions": {
+            "enum_sessions": [
+                "Could not establish password session: STATUS_LOGON_FAILURE",
+                "Could not establish guest session: STATUS_LOGON_FAILURE"
+            ]
+        },
+        "os_info": {
+            "enum_os_info": [
+                "Skipping 'srvinfo' run, not possible with provided credentials"
+            ]
+        }
+    }
+}

@@ -1,0 +1,8 @@
+host,EventCode,acct,count
+DC01,4624,"-,ANONYMOUS LOGON",8
+DC01,4624,"-,mkhan",36
+DC01,4625,"-,hykmizbz",1
+DC01,4625,"-,uzqjvvgz",1
+DC01,5140,"ANONYMOUS LOGON",2
+DC01,5140,mkhan,48
+DC01,5145,mkhan,2

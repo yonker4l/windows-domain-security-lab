@@ -1,0 +1,7 @@
+﻿
+IPAddress       ScopeId         ClientId             HostName             AddressState         LeaseExp
+                                                                                               iryTime 
+---------       -------         --------             --------             ------------         --------
+10.10.10.101    10.10.10.0      08-00-27-6c-9f-74    WS01.evilcorp.int... ActiveReservation            
+
+
